@@ -1,0 +1,2 @@
+Design:                   risc_processor
+Die area:                 ( 0 0 ) ( 1152000 1152000 )

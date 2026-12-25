@@ -1,0 +1,388 @@
+[INFO ODB-0227] LEF file: NanGate_15nm_OCL.tech.lef, created 14 layers, 6 vias
+[INFO ODB-0227] LEF file: NanGate_15nm_OCL.macro.lef, created 76 library cells
+[INFO IFP-0001] Added 723 rows of 8685 site NanGate_15nm_OCL.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 576.000 576.000 ) um
+[INFO IFP-0101] Core BBox: ( 10.112 11.520 ) ( 565.952 566.784 ) um
+[INFO IFP-0102] Core area:                       308637.942 um^2
+[INFO IFP-0103] Total instances area:            108244.304 um^2
+[INFO IFP-0104] Effective utilization:                0.351
+[INFO IFP-0105] Number of instances:                 155014
+[INFO PDN-0001] Inserting grid: core_grid
+[INFO PDN-0500] Runtime: 0.23s
+[INFO PSM-0040] All shapes on net VDD are connected.
+^[[2~[INFO PSM-0040] All shapes on net VSS are connected.
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 2000
+[INFO GPL-0003] SiteSize: (  0.064  0.768 ) um
+[INFO GPL-0004] CoreBBox: ( 10.112 11.520 ) ( 565.952 566.784 ) um
+[INFO GPL-0036] Movable instances area:     108244.304 um^2
+[INFO GPL-0037] Total instances area:       108244.304 um^2
+^[[B[INFO GPL-0035] Pin density area adjust:      8327.589 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:            155014
+[INFO GPL-0007] Movable instances:              155014
+[INFO GPL-0008] Fixed instances:                     0
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                 155034
+[INFO GPL-0011] Number of pins:                 541038
+[INFO GPL-0012] Die BBox:  (  0.000  0.000 ) ( 576.000 576.000 ) um
+[INFO GPL-0013] Core BBox: ( 10.112 11.520 ) ( 565.952 566.784 ) um
+[INFO GPL-0016] Core area:                  308637.942 um^2
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                308637.942 um^2
+[INFO GPL-0017] Fixed instances area:            0.000 um^2
+[INFO GPL-0018] Movable instances area:     116571.893 um^2
+[INFO GPL-0019] Utilization:                    37.770 %
+[INFO GPL-0020] Standard cells area:        116571.893 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+        Odb location = 0        Core center = 155014    Region center = 0
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.4200
+[INFO GPL-0024] Movable insts average area:      0.752 um^2
+[INFO GPL-0025] Ideal bin area:                  1.790 um^2
+[INFO GPL-0026] Ideal bin count:                172375
+[INFO GPL-0027] Total bin area:             308637.942 um^2
+[INFO GPL-0028] Bin count (X, Y):         256 ,    256
+[INFO GPL-0029] Bin size (W * H):       2.171 *  2.169 um
+[INFO GPL-0030] Number of bins:                  65536
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9996 |  1.150357e+05 |   +0.00% |  3.21e-16 |
+       10 |   0.9995 |  6.359509e+04 |  -44.72% |  5.24e-16 |
+       20 |   0.9995 |  6.188081e+04 |   -2.70% |  8.53e-16 |
+       30 |   0.9995 |  6.157245e+04 |   -0.50% |  1.39e-15 |
+       40 |   0.9995 |  6.141825e+04 |   -0.25% |  2.26e-15 |
+       50 |   0.9995 |  6.136839e+04 |   -0.08% |  3.69e-15 |
+       60 |   0.9995 |  6.137894e+04 |   +0.02% |  6.00e-15 |
+       70 |   0.9995 |  6.140314e+04 |   +0.04% |  9.78e-15 |
+       80 |   0.9995 |  6.148479e+04 |   +0.13% |  1.59e-14 |
+       90 |   0.9995 |  6.179069e+04 |   +0.50% |  2.59e-14 |
+      100 |   0.9994 |  6.300226e+04 |   +1.96% |  4.23e-14 |
+      110 |   0.9994 |  6.678251e+04 |   +6.00% |  6.88e-14 |
+      120 |   0.9992 |  7.491213e+04 |  +12.17% |  1.12e-13 |
+      130 |   0.9990 |  8.789287e+04 |  +17.33% |  1.82e-13 |
+      140 |   0.9986 |  1.040016e+05 |  +18.33% |  2.95e-13 |
+      150 |   0.9978 |  1.230613e+05 |  +18.33% |  4.78e-13 |
+      160 |   0.9963 |  1.472571e+05 |  +19.66% |  7.75e-13 |
+      170 |   0.9937 |  1.767186e+05 |  +20.01% |  1.25e-12 |
+      180 |   0.9892 |  2.126743e+05 |  +20.35% |  2.03e-12 |
+      190 |   0.9840 |  2.556811e+05 |  +20.22% |  3.27e-12 |
+      200 |   0.9772 |  3.054618e+05 |  +19.47% |  5.28e-12 |
+      210 |   0.9694 |  3.615247e+05 |  +18.35% |  8.49e-12 |
+      220 |   0.9606 |  4.286580e+05 |  +18.57% |  1.36e-11 |
+      230 |   0.9492 |  5.078976e+05 |  +18.49% |  2.18e-11 |
+      240 |   0.9351 |  5.962305e+05 |  +17.39% |  3.49e-11 |
+      250 |   0.9201 |  6.924970e+05 |  +16.15% |  5.56e-11 |
+      260 |   0.9036 |  7.912948e+05 |  +14.27% |  8.87e-11 |
+      270 |   0.8870 |  8.820323e+05 |  +11.47% |  1.42e-10 |
+      280 |   0.8595 |  9.590835e+05 |   +8.74% |  2.27e-10 |
+      290 |   0.8172 |  9.822451e+05 |   +2.41% |  3.67e-10 |
+      300 |   0.7837 |  9.977699e+05 |   +1.58% |  5.96e-10 |
+      310 |   0.7446 |  1.030417e+06 |   +3.27% |  9.64e-10 |
+      320 |   0.6986 |  1.053817e+06 |   +2.27% |  1.56e-09 |
+      330 |   0.6527 |  1.071280e+06 |   +1.66% |  2.53e-09 |
+      340 |   0.6051 |  1.087697e+06 |   +1.53% |  4.11e-09 |
+      350 |   0.5615 |  1.081497e+06 |   -0.57% |  6.69e-09 |
+      360 |   0.5077 |  1.114931e+06 |   +3.09% |  1.08e-08 |
+      370 |   0.4646 |  1.100396e+06 |   -1.30% |  1.76e-08 |
+      380 |   0.4202 |  1.091685e+06 |   -0.79% |  2.87e-08 |
+      390 |   0.3801 |  1.076379e+06 |   -1.40% |  4.67e-08 |
+      400 |   0.3385 |  1.066636e+06 |   -0.91% |  7.53e-08 |
+      410 |   0.3092 |  1.049241e+06 |   -1.63% |  1.11e-07 |
+      420 |   0.2776 |  1.039590e+06 |   -0.92% |  1.63e-07 |
+      430 |   0.2467 |  1.032423e+06 |   -0.69% |  2.41e-07 |
+      440 |   0.2167 |  1.027039e+06 |   -0.52% |  3.54e-07 |
+      450 |   0.1874 |  1.022735e+06 |   -0.42% |  5.22e-07 |
+      460 |   0.1630 |  1.018858e+06 |   -0.38% |  7.69e-07 |
+      470 |   0.1403 |  1.015601e+06 |   -0.32% |  1.13e-06 |
+      480 |   0.1216 |  1.013814e+06 |   -0.18% |  1.67e-06 |
+      490 |   0.1081 |  1.012982e+06 |   -0.08% |  2.46e-06 |
+      497 |   0.0994 |  1.013805e+06 |          |  3.35e-06 |
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 497
+[INFO GPL-1002] Placed Cell Area            116571.8928
+[INFO GPL-1003] Available Free Area         308637.9418
+[INFO GPL-1004] Minimum Feasible Density        0.3800 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.4197
+[INFO GPL-1008]     - For 80% usage of free space: 0.4721
+[INFO GPL-1009]     - For 50% usage of free space: 0.7554
+[INFO GPL-1014] Final placement area: 116571.89 (+0.00%)
+[INFO RSZ-0042] Inserted 34164 tie TIEH instances.
+[INFO RSZ-0042] Inserted 1561 tie TIEL instances.
+Found 0 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 35872
+[INFO PPL-0002] Number of I/O             52
+[INFO PPL-0003] Number of I/O w/sink      52
+[INFO PPL-0004] Number of I/O w/o sink    0
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 12308.37 um.
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 2000
+[INFO GPL-0003] SiteSize: (  0.064  0.768 ) um
+[INFO GPL-0004] CoreBBox: ( 10.112 11.520 ) ( 565.952 566.784 ) um
+[INFO GPL-0036] Movable instances area:     113356.161 um^2
+[INFO GPL-0037] Total instances area:       113356.161 um^2
+[INFO GPL-0035] Pin density area adjust:      7318.407 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:            189681
+[INFO GPL-0007] Movable instances:              189681
+[INFO GPL-0008] Fixed instances:                     0
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                 189701
+[INFO GPL-0011] Number of pins:                 575757
+[INFO GPL-0012] Die BBox:  (  0.000  0.000 ) ( 576.000 576.000 ) um
+[INFO GPL-0013] Core BBox: ( 10.112 11.520 ) ( 565.952 566.784 ) um
+[INFO GPL-0016] Core area:                  308637.942 um^2
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                308637.942 um^2
+[INFO GPL-0017] Fixed instances area:            0.000 um^2
+[INFO GPL-0018] Movable instances area:     120674.568 um^2
+[INFO GPL-0019] Utilization:                    39.099 %
+[INFO GPL-0020] Standard cells area:        120674.568 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+        Odb location = 189681   Core center = 0 Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00667546 HPWL: 2580561660
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00912943 HPWL: 1567783383
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00806532 HPWL: 1336673427
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00872903 HPWL: 1215473717
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00669653 HPWL: 1127389672
+[InitialPlace]  Iter: 6 conjugate gradient residual: 0.00773586 HPWL: 1073633167
+[InitialPlace]  Iter: 7 conjugate gradient residual: 0.00565560 HPWL: 1034571869
+[InitialPlace]  Iter: 8 conjugate gradient residual: 0.00541912 HPWL: 1006011935
+[InitialPlace]  Iter: 9 conjugate gradient residual: 0.00665969 HPWL: 984950806
+[InitialPlace]  Iter: 10 conjugate gradient residual: 0.00373481 HPWL: 972188475
+[InitialPlace]  Iter: 11 conjugate gradient residual: 0.00320597 HPWL: 960948339
+[InitialPlace]  Iter: 12 conjugate gradient residual: 0.00298930 HPWL: 950725786
+[InitialPlace]  Iter: 13 conjugate gradient residual: 0.00321459 HPWL: 946065269
+[InitialPlace]  Iter: 14 conjugate gradient residual: 0.00307385 HPWL: 939215906
+[InitialPlace]  Iter: 15 conjugate gradient residual: 0.00294603 HPWL: 934580878
+[InitialPlace]  Iter: 16 conjugate gradient residual: 0.00384269 HPWL: 929514408
+[InitialPlace]  Iter: 17 conjugate gradient residual: 0.00164316 HPWL: 923787195
+[InitialPlace]  Iter: 18 conjugate gradient residual: 0.00176194 HPWL: 920858983
+[InitialPlace]  Iter: 19 conjugate gradient residual: 0.00269912 HPWL: 917832410
+[InitialPlace]  Iter: 20 conjugate gradient residual: 0.00226401 HPWL: 915091693
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.4200
+[INFO GPL-0024] Movable insts average area:      0.636 um^2
+[INFO GPL-0025] Ideal bin area:                  1.515 um^2
+[INFO GPL-0026] Ideal bin count:                203754
+[INFO GPL-0027] Total bin area:             308637.942 um^2
+[INFO GPL-0028] Bin count (X, Y):         256 ,    256
+[INFO GPL-0029] Bin size (W * H):       2.171 *  2.169 um
+[INFO GPL-0030] Number of bins:                  65536
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9975 |  1.139089e+05 |   +0.00% |  2.28e-16 |
+       10 |   0.9941 |  1.461644e+05 |  +28.32% |  3.68e-16 |
+       20 |   0.9929 |  1.432157e+05 |   -2.02% |  6.00e-16 |
+       30 |   0.9917 |  1.453346e+05 |   +1.48% |  9.76e-16 |
+       40 |   0.9911 |  1.473173e+05 |   +1.36% |  1.59e-15 |
+       50 |   0.9903 |  1.489946e+05 |   +1.14% |  2.59e-15 |
+       60 |   0.9896 |  1.507810e+05 |   +1.20% |  4.21e-15 |
+       70 |   0.9894 |  1.524089e+05 |   +1.08% |  6.86e-15 |
+       80 |   0.9891 |  1.537068e+05 |   +0.85% |  1.12e-14 |
+       90 |   0.9891 |  1.541915e+05 |   +0.32% |  1.82e-14 |
+      100 |   0.9890 |  1.538289e+05 |   -0.24% |  2.96e-14 |
+      110 |   0.9890 |  1.530993e+05 |   -0.47% |  4.83e-14 |
+      120 |   0.9889 |  1.524034e+05 |   -0.45% |  7.87e-14 |
+      130 |   0.9890 |  1.523318e+05 |   -0.05% |  1.28e-13 |
+      140 |   0.9890 |  1.536976e+05 |   +0.90% |  2.09e-13 |
+      150 |   0.9887 |  1.573192e+05 |   +2.36% |  3.40e-13 |
+      160 |   0.9881 |  1.635537e+05 |   +3.96% |  5.52e-13 |
+      170 |   0.9870 |  1.730080e+05 |   +5.78% |  8.98e-13 |
+      180 |   0.9853 |  1.867328e+05 |   +7.93% |  1.46e-12 |
+      190 |   0.9824 |  2.067608e+05 |  +10.73% |  2.37e-12 |
+      200 |   0.9781 |  2.350982e+05 |  +13.71% |  3.83e-12 |
+      210 |   0.9712 |  2.741064e+05 |  +16.59% |  6.19e-12 |
+      220 |   0.9610 |  3.304687e+05 |  +20.56% |  9.96e-12 |
+      230 |   0.9475 |  4.106492e+05 |  +24.26% |  1.60e-11 |
+      240 |   0.9316 |  4.939414e+05 |  +20.28% |  2.55e-11 |
+      250 |   0.9155 |  5.785076e+05 |  +17.12% |  4.08e-11 |
+      260 |   0.8964 |  6.615411e+05 |  +14.35% |  6.53e-11 |
+      270 |   0.8727 |  7.420142e+05 |  +12.16% |  1.04e-10 |
+      280 |   0.8390 |  8.055388e+05 |   +8.56% |  1.68e-10 |
+      290 |   0.8047 |  8.380444e+05 |   +4.04% |  2.71e-10 |
+      300 |   0.7732 |  8.532654e+05 |   +1.82% |  4.40e-10 |
+      310 |   0.7304 |  8.865427e+05 |   +3.90% |  7.12e-10 |
+      320 |   0.6882 |  9.333969e+05 |   +5.29% |  1.15e-09 |
+      330 |   0.6459 |  9.458894e+05 |   +1.34% |  1.86e-09 |
+      340 |   0.5977 |  9.388099e+05 |   -0.75% |  3.03e-09 |
+      350 |   0.5571 |  9.835510e+05 |   +4.77% |  4.89e-09 |
+      360 |   0.5265 |  9.782640e+05 |   -0.54% |  7.95e-09 |
+      370 |   0.4875 |  9.780895e+05 |   -0.02% |  1.29e-08 |
+      380 |   0.4453 |  9.427638e+05 |   -3.61% |  2.10e-08 |
+      390 |   0.4018 |  9.666675e+05 |   +2.54% |  3.41e-08 |
+      400 |   0.3650 |  9.664237e+05 |   -0.03% |  5.53e-08 |
+      410 |   0.3288 |  9.496251e+05 |   -1.74% |  8.64e-08 |
+      420 |   0.2978 |  9.299620e+05 |   -2.07% |  1.27e-07 |
+      430 |   0.2669 |  9.170029e+05 |   -1.39% |  1.87e-07 |
+      440 |   0.2356 |  9.069128e+05 |   -1.10% |  2.76e-07 |
+      450 |   0.2069 |  9.003888e+05 |   -0.72% |  4.07e-07 |
+      460 |   0.1793 |  8.953219e+05 |   -0.56% |  5.99e-07 |
+      470 |   0.1546 |  8.909997e+05 |   -0.48% |  8.82e-07 |
+      480 |   0.1333 |  8.879607e+05 |   -0.34% |  1.30e-06 |
+      490 |   0.1160 |  8.861888e+05 |   -0.20% |  1.91e-06 |
+      500 |   0.1019 |  8.860116e+05 |   -0.02% |  2.82e-06 |
+      502 |   0.0994 |  8.862485e+05 |          |  3.17e-06 |
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 502
+[INFO GPL-1002] Placed Cell Area            120674.5682
+[INFO GPL-1003] Available Free Area         308637.9418
+[INFO GPL-1004] Minimum Feasible Density        0.4000 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.4344
+[INFO GPL-1008]     - For 80% usage of free space: 0.4887
+[INFO GPL-1009]     - For 50% usage of free space: 0.7820
+[INFO GPL-1014] Final placement area: 120674.57 (+0.00%)
+[INFO DPL-0006] Core area: 308637.94 um^2
+[INFO DPL-0007] Movable instances area: 113356.16 um^2
+[INFO DPL-0008] Fixed instances area within core: 0.00 um^2
+[INFO DPL-0009] Utilization: 36.7%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically
+        Automatic search window extension enabled.
+        Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 189681 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |       1238 |       220 |      1018
+        1 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 1.
+[INFO DPL-0500] Runtime: 3.64s
+Placement Analysis
+---------------------------------
+total displacement     202103.4 u
+average displacement        1.1 u
+max displacement            6.9 u
+original HPWL          888529.4 u
+legalized HPWL        1165009.0 u
+delta HPWL                   31 %
+
+Design area 113356 um^2 37% utilization.
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0160] Warning: MINT1 does not have viaDef aligned with layer direction, generating new viaDef VINT1_FR.
+[WARNING DRT-0160] Warning: MINT2 does not have viaDef aligned with layer direction, generating new viaDef VINT2_FR.
+[WARNING DRT-0160] Warning: MINT3 does not have viaDef aligned with layer direction, generating new viaDef VINT3_FR.
+[WARNING DRT-0160] Warning: MINT4 does not have viaDef aligned with layer direction, generating new viaDef VINT4_FR.
+
+Units:                2000
+Number of layers:     13
+Number of macros:     76
+Number of vias:       15
+Number of viarulegen: 40
+
+[INFO DRT-0150] Reading design.
+[WARNING DRT-0120] Large net clk has 33941 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net oper[0] has 293 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net oper[1] has 135 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net rAA[0] has 259 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net rAA[1] has 131 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net rAB[0] has 259 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net rAB[1] has 131 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net stO has 128 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net wrt_ins[0] has 513 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net wrt_ins[1] has 513 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net wrt_ins[2] has 513 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net wrt_ins[3] has 513 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net wrt_ins[4] has 513 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net wrt_ins[5] has 513 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net wrt_ins[6] has 513 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net wrt_ins[7] has 513 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net EX/AU/art_in[31] has 529 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net EX/AU/clk2 has 196 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net IF/IM/_0523_ has 257 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net IF/IM/_0558_ has 257 pins which may impact routing performance. Consider optimization.
+
+Design:                   risc_processor
+Die area:                 ( 0 0 ) ( 1152000 1152000 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     189681
+Number of terminals:      54
+Number of snets:          2
+Number of nets:           189701
+
+[INFO DRT-0167] List of default vias:
+  Layer VINT1
+    default via: VINT1_FR
+  Layer VINT2
+    default via: VINT2_FR
+  Layer VINT3
+    default via: VINT3_FR
+  Layer VINT4
+    default via: VINT4_FR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+  Complete 100000 instances.
+[INFO DRT-0164] Number of unique instances = 53.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0018]   Complete 100000 insts.
+[INFO DRT-0024]   Complete ACT.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete M1.
+[INFO DRT-0024]   Complete V1.
+[INFO DRT-0024]   Complete MINT1.
+[INFO DRT-0024]   Complete VINT1.
+[INFO DRT-0024]   Complete MINT2.
+[INFO DRT-0024]   Complete VINT2.
+[INFO DRT-0024]   Complete MINT3.
+[INFO DRT-0024]   Complete VINT3.
+[INFO DRT-0024]   Complete MINT4.
+[INFO DRT-0024]   Complete VINT4.
+[INFO DRT-0024]   Complete MINT5.
+[INFO DRT-0033] ACT shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] M1 shape region query size = 4045834.
+[INFO DRT-0033] V1 shape region query size = 743064.
+[INFO DRT-0033] MINT1 shape region query size = 327282.
+[INFO DRT-0033] VINT1 shape region query size = 101360.
+[INFO DRT-0033] MINT2 shape region query size = 40576.
+[INFO DRT-0033] VINT2 shape region query size = 101360.
+[INFO DRT-0033] MINT3 shape region query size = 21896.
+[INFO DRT-0033] VINT3 shape region query size = 56448.
+[INFO DRT-0033] MINT4 shape region query size = 2408.
+[INFO DRT-0033] VINT4 shape region query size = 61152.
+[INFO DRT-0033] MINT5 shape region query size = 840.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0078]   Complete 282 pins.
+[INFO DRT-0081]   Complete 53 unique inst patterns.
+[INFO DRT-0082]   Complete 10000 groups.
+[INFO DRT-0082]   Complete 20000 groups.
+[INFO DRT-0082]   Complete 30000 groups.
+[INFO DRT-0082]   Complete 40000 groups.
+[INFO DRT-0082]   Complete 50000 groups.
+[INFO DRT-0082]   Complete 60000 groups.
+[INFO DRT-0082]   Complete 70000 groups.
+[INFO DRT-0082]   Complete 80000 groups.
+[INFO DRT-0082]   Complete 90000 groups.
+[INFO DRT-0082]   Complete 100000 groups.
+[INFO DRT-0084]   Complete 189681 groups.
+#scanned instances     = 189681
+#unique  instances     = 53
+#stdCellGenAp          = 1175
+#stdCellValidPlanarAp  = 30
+#stdCellValidViaAp     = 1123
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 575705
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:00:02, elapsed time = 00:00:02, memory = 2051.39 (MB), peak = 2163.81 (MB)

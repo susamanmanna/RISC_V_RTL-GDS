@@ -1,0 +1,6 @@
+create_clock -name clk -period 320  [get_ports clk]
+#set_input_delay 2.0 [get_ports A[0]]
+#set_input_delay 2.0 [get_ports B[0]]
+#set_input_delay 2.0  [get_ports carry_in]
+#set_output_delay 2.0   [get_ports sum[31]]
+#set_output_delay 2.0  [get_ports carry_out]

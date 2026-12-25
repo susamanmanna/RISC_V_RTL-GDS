@@ -1,0 +1,14 @@
+read_verilog pipeline_processor.v
+proc
+clean
+show risc_processor
+opt
+share -aggressive
+memory_map
+opt
+techmap
+dfflibmap -liberty NanGate_15nm_OCL_typical_conditional_ecsm.lib
+abc -liberty NanGate_15nm_OCL_typical_conditional_ecsm.lib
+hilomap -singleton -hicell TIEH Z -locell TIEL  ZN
+clean
+write_verilog -noattr -noexpr -nohex -nodec risc_synthesis_opt.v

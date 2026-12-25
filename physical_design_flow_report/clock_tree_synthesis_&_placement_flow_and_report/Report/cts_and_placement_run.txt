@@ -1,0 +1,2281 @@
+
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |    189701
+
+    final |     +0.3% |       0 |     240 |           240 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0036] Found 240 capacitance violations.
+[INFO RSZ-0038] Inserted 240 buffers in 240 nets.
+[INFO RSZ-0504] Runtime: 11.62s
+Startpoint: EX/_1335_ (rising edge-triggered flip-flop clocked by clk')
+Endpoint: MA/M23/ms4/_68_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+ 210.00  210.00   clock clk' (rise edge)
+   0.00  210.00   clock network delay (ideal)
+   0.00  210.00 ^ EX/_1335_/CLK (DFFRNQ_X1)
+  29.52  239.52 ^ EX/_1335_/Q (DFFRNQ_X1)
+  16.04  255.57 ^ MA/BA/Z (BUF_X8)
+  56.85  312.41 v MA/d/_21_/ZN (INV_X1)
+  60.40  372.81 ^ MA/d/_62_/ZN (NOR2_X1)
+  17.41  390.22 ^ MA/_237_/Z (AND2_X1)
+  21.52  411.75 ^ MA/M23/bS/b11/Z (BUF_X4)
+   4.54  416.28 ^ MA/M23/bS/b21/Z (BUF_X4)
+   4.09  420.37 ^ MA/M23/bS/b32/Z (BUF_X4)
+   3.56  423.93 ^ MA/M23/bS/b43/Z (BUF_X4)
+  64.10  488.03 ^ MA/M23/_26_/Z (AND2_X1)
+  30.43  518.46 ^ MA/M23/ms4/_36_/Z (MUX2_X1)
+   0.02  518.48 ^ MA/M23/ms4/_68_/D (DFFRNQ_X1)
+         518.48   data arrival time
+
+ 420.00  420.00   clock clk (rise edge)
+   0.00  420.00   clock network delay (ideal)
+   0.00  420.00   clock reconvergence pessimism
+         420.00 ^ MA/M23/ms4/_68_/CLK (DFFRNQ_X1)
+  -4.89  415.11   library setup time
+         415.11   data required time
+---------------------------------------------------------
+         415.11   data required time
+        -518.48   data arrival time
+---------------------------------------------------------
+        -103.37   slack (VIOLATED)
+
+
+[WARNING CTS-0132] -balance_levels is obsolete.
+[INFO CTS-0050] Root buffer is BUF_X4.
+[INFO CTS-0051] Sink buffer is BUF_X8.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    BUF_X4
+                    BUF_X8
+[INFO CTS-0049] Characterization buffer is BUF_X8.
+[INFO CTS-0007] Net "clk" found for clock "clk".
+[INFO CTS-0010]  Clock net "clk" has 33940 sinks.
+[WARNING CTS-0041] Net "_065_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_064_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_063_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_062_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_061_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_060_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_059_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_058_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_057_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_056_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_055_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_054_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_053_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_052_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_051_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_050_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_049_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_048_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_047_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_046_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_045_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_044_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_043_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_042_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_041_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_040_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_039_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_038_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_037_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_036_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_035_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_034_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_033_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_032_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_031_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_030_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_029_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_028_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_027_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_026_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_025_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_024_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_023_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_022_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_021_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_020_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_019_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_018_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_017_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_016_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_015_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_014_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_013_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_012_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_011_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_010_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_009_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_008_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_007_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_006_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_005_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_004_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_003_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "_002_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_119_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_118_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_117_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_116_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_115_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_114_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_113_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_112_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_111_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_110_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_109_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_108_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_107_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_106_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_105_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_104_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_103_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_102_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_101_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_100_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_099_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_098_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_097_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_096_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_095_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_094_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_093_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_092_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_091_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_090_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_089_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_088_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_087_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_086_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_085_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_084_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_083_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_082_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_081_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_080_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_079_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_078_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_077_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_076_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_075_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_074_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_073_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_072_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_071_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_070_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_069_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_068_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_067_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_066_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_065_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_064_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_063_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_062_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_061_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_060_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_059_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_058_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_057_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_056_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_055_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_054_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_053_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_052_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_051_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_050_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_049_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_048_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_047_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_046_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_045_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_044_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_043_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_042_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_041_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_040_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_039_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_038_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_037_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_036_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_035_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_034_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_033_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_032_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_031_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_030_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_029_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_028_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_027_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_026_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_025_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_024_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_023_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_022_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_021_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_020_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_019_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_018_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_017_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_016_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_015_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_014_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_013_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_012_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_011_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_010_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_009_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_008_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_007_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_006_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_005_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_004_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_003_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_002_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_001_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "OD\/_000_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_070_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_069_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_068_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_067_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_066_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_065_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_064_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_063_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_062_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_061_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_060_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_059_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_058_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_057_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_056_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_055_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_054_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_053_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_052_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_051_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_050_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_049_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_048_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_047_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_046_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_045_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_044_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_043_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_042_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_041_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_040_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_039_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_038_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_037_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_036_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_035_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_034_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_033_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_032_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_031_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_030_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_029_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_028_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_027_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_026_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_025_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_024_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_023_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_022_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_021_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_020_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_019_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_018_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_017_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_016_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_015_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_014_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_013_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_012_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_011_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_010_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_009_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_008_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_007_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_006_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_005_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_004_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_003_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_002_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_001_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/_000_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E031" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E030" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E029" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E028" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E027" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E026" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E025" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E024" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E023" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E022" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E021" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E020" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E019" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E018" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E017" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E016" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E015" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E014" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E013" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E012" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E011" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E010" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E009" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E008" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E007" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E006" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E005" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E004" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E003" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E002" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E001" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "MA\/E000" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_065_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_064_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_063_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_062_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_061_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_060_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_059_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_058_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_057_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_056_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_055_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_054_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_053_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_052_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_051_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_050_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_049_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_048_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_047_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_046_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_045_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_044_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_043_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_042_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_041_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_040_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_039_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_038_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_037_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_036_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_035_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_034_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_033_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_032_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_031_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_030_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_029_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_028_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_027_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_026_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_025_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_024_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_023_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_022_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_021_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_020_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_019_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_018_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_017_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_016_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_015_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_014_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_013_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_012_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_011_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_010_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_009_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_008_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_007_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_006_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_005_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_004_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_003_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "IF\/_002_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0143_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0142_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0141_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0140_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0139_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0138_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0137_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0136_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0135_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0134_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0133_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0132_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0131_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0130_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0129_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0128_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0127_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0126_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0125_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0124_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0123_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0122_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0121_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0120_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0119_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0118_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0117_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0116_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0115_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0114_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0113_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0112_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0111_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0110_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0109_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0108_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0107_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0106_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0105_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0104_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0103_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0102_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0101_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0100_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0099_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0098_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0097_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0096_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0095_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0094_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0093_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0092_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0091_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0090_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0089_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0088_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0087_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0086_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0085_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0084_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0083_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0082_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0081_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0080_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0079_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0078_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0077_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0076_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0075_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0074_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0073_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0072_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0071_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0070_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0069_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0068_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0067_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0066_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0065_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0064_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0063_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0062_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0061_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0060_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0059_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0058_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0057_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0056_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0055_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0054_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0053_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0052_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0051_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0050_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0049_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0048_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0047_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0046_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0045_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0044_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0043_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0042_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0041_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0040_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0039_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0038_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0037_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0036_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0035_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0034_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0033_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0032_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0031_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0030_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0029_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0028_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0027_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0026_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0025_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0024_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0023_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0022_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0021_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0020_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0019_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0018_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0017_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0016_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0015_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0014_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0013_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0012_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0011_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0010_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0009_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0008_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0007_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0006_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0005_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0004_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0003_" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "EX\/_0002_" has 1 sinks. Skipping...
+[INFO CTS-0010]  Clock net "EX/AU/clk2" has 195 sinks.
+[INFO CTS-0008] TritonCTS found 2 clock nets.
+[INFO CTS-0097] Characterization used 2 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 33940.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 7680  dbu (3 um).
+[INFO CTS-0206] Best clustering solution was found from max clustering size of 25 and max clustering diameter of 54.
+[INFO CTS-0019]  Total number of sinks after clustering: 1692.
+[INFO CTS-0024]  Normalized sink region: [(4.61304, 4.02632), (145.88, 146.816)].
+[INFO CTS-0025]     Width:  141.2668.
+[INFO CTS-0026]     Height: 142.7895.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 846
+    Sub-region size: 141.2668 X 71.3947
+[INFO CTS-0034]     Segment length (rounded): 36.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 423
+    Sub-region size: 70.6334 X 71.3947
+[INFO CTS-0034]     Segment length (rounded): 36.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 212
+    Sub-region size: 70.6334 X 35.6974
+[INFO CTS-0034]     Segment length (rounded): 18.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 106
+    Sub-region size: 35.3167 X 35.6974
+[INFO CTS-0034]     Segment length (rounded): 18.
+ Level 5
+    Direction: Vertical
+    Sinks per sub-region: 53
+    Sub-region size: 35.3167 X 17.8487
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 6
+    Direction: Horizontal
+    Sinks per sub-region: 27
+    Sub-region size: 17.6583 X 17.8487
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 7
+    Direction: Vertical
+    Sinks per sub-region: 14
+    Sub-region size: 17.6583 X 8.9243
+[INFO CTS-0034]     Segment length (rounded): 4.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (231.906 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 1692.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net EX\/AU\/clk2.
+[INFO CTS-0028]  Total number of sinks: 195.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 7680  dbu (3 um).
+[INFO CTS-0023]  Original sink region: [(280832, 638208), (416640, 811776)].
+[INFO CTS-0024]  Normalized sink region: [(36.5667, 83.1), (54.25, 105.7)].
+[INFO CTS-0025]     Width:  17.6833.
+[INFO CTS-0026]     Height: 22.6000.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 98
+    Sub-region size: 17.6833 X 11.3000
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 49
+    Sub-region size: 8.8417 X 11.3000
+[INFO CTS-0034]     Segment length (rounded): 4.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 25
+    Sub-region size: 8.8417 X 5.6500
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 13
+    Sub-region size: 4.4208 X 5.6500
+[INFO CTS-0034]     Segment length (rounded): 2.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (231.906 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 195.
+[INFO CTS-0018]     Created 1851 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 7.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 7.
+[INFO CTS-0015]     Created 1851 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 4:1, 6:1, 7:3, 8:5, 9:3, 10:7, 11:15, 12:20, 13:30, 14:27, 15:24, 16:27, 17:47, 18:161, 19:316, 20:435, 21:400, 22:196, 23:68, 24:31, 25:2, 28:1..
+[INFO CTS-0017]     Max level of the clock tree: 7.
+[INFO CTS-0018]     Created 17 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 17 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 7:1, 8:1, 9:2, 10:1, 11:2, 12:2, 13:2, 14:1, 15:2, 16:1, 20:1..
+[INFO CTS-0017]     Max level of the clock tree: 4.
+[INFO CTS-0098] Clock net "clk"
+[INFO CTS-0099]  Sinks 33940
+[INFO CTS-0100]  Leaf buffers 1692
+[INFO CTS-0101]  Average sink wire length 1043.49 um
+[INFO CTS-0102]  Path depth 7 - 7
+[INFO CTS-0098] Clock net "EX\/AU\/clk2"
+[INFO CTS-0099]  Sinks 195
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 98.30 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0033] Balancing latency for clock clk
+[INFO CTS-0036]  inserted 614 delay buffers
+[INFO CTS-0037] Total number of delay buffers: 614
+[INFO CTS-0500] Runtime: 11.65s
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove
+[INFO RSZ-0094] Found 32931 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 32931 out of 32931 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% | -153.643 |    -2366.0 | -2687234.8 |  32931 | MA/M23/ms31/_86_/D
+      10* |       0 |       9 |        0 |      0 |     0 |    +0.0% | -150.961 |    -2344.6 | -2677267.2 |  32931 | MA/M23/ms29/_85_/D
+      20* |       0 |      19 |        0 |      0 |     0 |    +0.0% | -147.097 |    -2321.9 | -2666361.5 |  32931 | MA/M17/ms13/_71_/D
+      30* |       0 |      29 |        0 |      0 |     0 |    +0.0% | -140.912 |    -2315.7 | -2655580.5 |  32931 | MA/M23/ms4/_84_/D
+      40* |       0 |      39 |        0 |      0 |     0 |    +0.0% | -138.484 |    -2312.8 | -2644896.8 |  32931 | MA/M2/ms9/_65_/D
+      50* |       0 |      49 |        0 |      0 |     0 |    +0.0% | -136.553 |    -2309.1 | -2634243.5 |  32931 | MA/M25/ms8/_66_/D
+      60* |       0 |      59 |        0 |      0 |     0 |    +0.0% | -135.978 |    -2307.6 | -2623366.8 |  32931 | MA/M23/ms7/_66_/D
+      70* |       0 |      69 |        0 |      0 |     0 |    +0.0% | -135.412 |    -2306.8 | -2612311.8 |  32931 | MA/M25/ms18/_78_/D
+      80* |       0 |      79 |        0 |      0 |     0 |    +0.0% | -134.939 |    -2305.7 | -2601596.8 |  32931 | MA/M2/ms7/_77_/D
+      90* |       0 |      89 |        0 |      0 |     0 |    +0.0% | -133.967 |    -2293.6 | -2590583.5 |  32931 | MA/M2/ms13/_78_/D
+     100* |       0 |      99 |        0 |      0 |     0 |    +0.0% | -132.590 |    -2283.9 | -2579629.5 |  32931 | MA/M2/ms5/_66_/D
+     110* |       0 |     109 |        0 |      0 |     0 |    +0.0% | -130.783 |    -2260.6 | -2568585.2 |  32931 | MA/M21/ms18/_81_/D
+     120* |       0 |     119 |        0 |      0 |     0 |    +0.0% | -129.650 |    -2257.3 | -2557718.5 |  32931 | MA/M27/ms25/_80_/D
+     130* |       0 |     129 |        0 |      0 |     0 |    +0.0% | -128.891 |    -2248.5 | -2546827.8 |  32931 | MA/M27/ms0/_93_/D
+     140* |       0 |     139 |        0 |      0 |     0 |    +0.0% | -127.673 |    -2246.4 | -2536002.8 |  32931 | MA/M3/ms31/_72_/D
+     150* |       0 |     149 |        0 |      0 |     0 |    +0.0% | -126.715 |    -2225.7 | -2525219.0 |  32931 | MA/M27/ms24/_84_/D
+     160* |       0 |     159 |        0 |      0 |     0 |    +0.0% | -125.657 |    -2224.2 | -2514286.8 |  32931 | MA/M2/ms22/_94_/D
+     170* |       0 |     169 |        0 |      0 |     0 |    +0.0% | -124.735 |    -2218.2 | -2503566.2 |  32931 | MA/M22/ms10/_68_/D
+     180* |       0 |     179 |        0 |      0 |     0 |    +0.0% | -124.061 |    -2213.1 | -2492618.0 |  32931 | MA/M27/ms6/_93_/D
+     190* |       0 |     189 |        0 |      0 |     0 |    +0.0% | -123.362 |    -2208.8 | -2481864.5 |  32931 | MA/M19/ms19/_65_/D
+     200* |       0 |     199 |        0 |      0 |     0 |    +0.0% | -121.543 |    -2202.9 | -2470980.5 |  32931 | MA/M17/ms17/_82_/D
+     210* |       0 |     209 |        0 |      0 |     0 |    +0.0% | -120.475 |    -2200.6 | -2460600.8 |  32931 | MA/M19/ms17/_80_/D
+     220* |       0 |     219 |        0 |      0 |     0 |    +0.0% | -119.348 |    -2197.8 | -2450121.8 |  32931 | MA/M18/ms4/_71_/D
+     230* |       0 |     229 |        0 |      0 |     0 |    +0.0% | -118.167 |    -2174.3 | -2306284.5 |  32931 | MA/M16/ms21/_65_/D
+     240* |       0 |     239 |        0 |      0 |     0 |    +0.0% | -116.562 |    -2165.9 | -2295601.5 |  32931 | MA/M18/ms9/_93_/D
+     250* |       0 |     249 |        0 |      0 |     0 |    +0.0% | -115.202 |    -2148.4 | -2284792.8 |  32931 | MA/M16/ms18/_69_/D
+     260* |       0 |     259 |        0 |      0 |     0 |    +0.0% | -113.778 |    -2145.3 | -2273684.2 |  32931 | MA/M16/ms25/_74_/D
+     270* |       0 |     269 |        0 |      0 |     0 |    +0.0% | -112.513 |    -2134.8 | -2262862.5 |  32931 | MA/M11/ms26/_90_/D
+     280* |       0 |     279 |        0 |      0 |     0 |    +0.0% | -111.177 |    -2126.6 | -2252095.5 |  32931 | MA/M22/ms1/_79_/D
+     290* |       0 |     289 |        0 |      0 |     0 |    +0.0% | -109.914 |    -2121.9 | -2241409.2 |  32931 | MA/M16/ms4/_93_/D
+     300* |       0 |     299 |        0 |      0 |     0 |    +0.0% | -109.167 |    -2113.8 | -2230932.8 |  32931 | MA/M16/ms1/_90_/D
+     310* |       0 |     309 |        0 |      0 |     0 |    +0.0% | -107.631 |    -2092.6 | -2220130.0 |  32931 | MA/M0/ms25/_91_/D
+     320* |       0 |     319 |        0 |      0 |     0 |    +0.0% | -106.445 |    -2084.6 | -2209350.2 |  32931 | MA/M1/ms27/_64_/D
+     330* |       0 |     329 |        0 |      0 |     0 |    +0.0% | -105.219 |    -2078.0 | -2198534.5 |  32931 | MA/M20/ms29/_92_/D
+     340* |       0 |     339 |        0 |      0 |     0 |    +0.0% | -104.561 |    -2039.1 | -2046740.8 |  32931 | MA/M29/ms21/_86_/D
+     350* |       0 |     349 |        0 |      0 |     0 |    +0.0% | -101.636 |    -2033.3 | -2035822.2 |  32931 | MA/M8/ms19/_69_/D
+     360* |       0 |     359 |        0 |      0 |     0 |    +0.0% | -101.066 |    -2025.8 | -2025113.2 |  32931 | MA/M31/ms16/_88_/D
+     370* |       0 |     369 |        0 |      0 |     0 |    +0.0% | -100.590 |    -2022.8 | -2014498.2 |  32931 | MA/M26/ms8/_71_/D
+     380* |       0 |     379 |        0 |      0 |     0 |    +0.0% |  -99.818 |    -2019.2 | -2003775.5 |  32931 | MA/M24/ms25/_80_/D
+     390* |       0 |     388 |        0 |      1 |     0 |    +0.0% |  -99.257 |    -2008.0 | -1952850.2 |  32931 | MA/M26/ms0/_91_/D
+     400* |       0 |     398 |        0 |      1 |     0 |    +0.0% |  -98.571 |    -1999.9 | -1942050.1 |  32931 | MA/M26/ms4/_70_/D
+     410* |       0 |     408 |        0 |      1 |     0 |    +0.0% |  -97.806 |    -1997.4 | -1931267.5 |  32931 | MA/M29/ms12/_93_/D
+     420* |       0 |     418 |        0 |      1 |     0 |    +0.0% |  -97.219 |    -1995.2 | -1920394.4 |  32931 | MA/M14/ms29/_67_/D
+     430* |       0 |     428 |        0 |      1 |     0 |    +0.0% |  -96.609 |    -1993.1 | -1909611.2 |  32931 | MA/M8/ms22/_80_/D
+     440* |       0 |     438 |        0 |      1 |     0 |    +0.0% |  -96.036 |    -1990.3 | -1898718.4 |  32931 | MA/M14/ms20/_67_/D
+     450* |       0 |     447 |        5 |      1 |     0 |    +0.0% |  -95.585 |    -1939.1 | -1785225.5 |  32931 | MA/M1/ms26/_77_/D
+     460* |       0 |     454 |        8 |      2 |     1 |    +0.0% |  -93.634 |    -1895.9 | -1705628.0 |  32931 | MA/M0/ms17/_78_/D
+     470* |       0 |     464 |        8 |      2 |     1 |    +0.0% |  -91.762 |    -1894.1 | -1694848.0 |  32931 | MA/M1/ms5/_90_/D
+     480* |       0 |     474 |        8 |      2 |     1 |    +0.0% |  -89.991 |    -1884.6 | -1658424.8 |  32931 | MA/M23/ms22/_84_/D
+     490* |       0 |     479 |        8 |      6 |     2 |    +0.0% |  -89.127 |    -1882.6 | -1653092.8 |  32931 | MA/M23/ms19/_82_/D
+     500* |       0 |     485 |        8 |     10 |     2 |    +0.0% |  -88.255 |    -1874.4 | -1645964.1 |  32931 | MA/M27/ms12/_87_/D
+     510* |       0 |     493 |        8 |     12 |     2 |    +0.0% |  -87.287 |    -1863.3 | -1599324.0 |  32931 | MA/M23/ms29/_85_/D
+     520* |       0 |     501 |        8 |     14 |     2 |    +0.0% |  -86.653 |    -1860.4 | -1590416.4 |  32931 | MA/M30/ms15/_68_/D
+     530* |       0 |     511 |        8 |     14 |     2 |    +0.0% |  -85.379 |    -1854.1 | -1579936.6 |  32931 | MA/M14/ms23/_67_/D
+     540* |       0 |     521 |        8 |     14 |     2 |    +0.0% |  -84.684 |    -1852.0 | -1569220.8 |  32931 | MA/M20/ms18/_67_/D
+     550* |       0 |     529 |        8 |     16 |     2 |    +0.0% |  -84.018 |    -1846.4 | -1560161.6 |  32931 | MA/M7/ms15/_72_/D
+     560* |       0 |     539 |        8 |     16 |     2 |    +0.0% |  -83.367 |    -1834.8 | -1549951.5 |  32931 | MA/M9/ms31/_69_/D
+     570* |       0 |     545 |        8 |     20 |     2 |    +0.0% |  -82.723 |    -1832.6 | -1542551.4 |  32931 | MA/M9/ms24/_69_/D
+     580* |       0 |     554 |        8 |     21 |     2 |    +0.0% |  -82.280 |    -1830.8 | -1533101.5 |  32931 | MA/M8/ms12/_69_/D
+     590* |       0 |     564 |        8 |     21 |     2 |    +0.0% |  -81.831 |    -1827.4 | -1523213.6 |  32931 | MA/M7/ms12/_67_/D
+     600* |       0 |     571 |        8 |     22 |     4 |    +0.0% |  -81.538 |    -1821.9 | -1515548.5 |  32931 | MA/M22/ms19/_68_/D
+     610* |       0 |     579 |        8 |     24 |     4 |    +0.0% |  -81.142 |    -1816.1 | -1480388.5 |  32931 | MA/M26/ms24/_65_/D
+     620* |       0 |     587 |        8 |     25 |     5 |    +0.0% |  -80.479 |    -1794.8 | -1472367.8 |  32931 | MA/M26/ms25/_65_/D
+     630* |       0 |     593 |        8 |     28 |     6 |    +0.0% |  -79.905 |    -1790.7 | -1465242.0 |  32931 | MA/M28/ms26/_71_/D
+     640* |       0 |     598 |        8 |     30 |     9 |    +0.0% |  -79.089 |    -1785.2 | -1459315.9 |  32931 | MA/M4/ms0/_79_/D
+     650* |       0 |     606 |        8 |     32 |     9 |    +0.0% |  -78.735 |    -1778.7 | -1450450.0 |  32931 | MA/M18/ms28/_81_/D
+     660* |       0 |     613 |        8 |     35 |     9 |    +0.0% |  -78.314 |    -1775.8 | -1442995.1 |  32931 | MA/M17/ms5/_83_/D
+     670* |       0 |     618 |        8 |     39 |    10 |    +0.0% |  -78.026 |    -1771.5 | -1436540.1 |  32931 | MA/M31/ms15/_70_/D
+     680* |       0 |     626 |        8 |     41 |    10 |    +0.0% |  -78.382 |    -1768.0 | -1434039.1 |  32931 | MA/M23/ms5/_84_/D
+     690* |       0 |     635 |        8 |     42 |    10 |    +0.0% |  -77.206 |    -1762.4 | -1403112.6 |  32931 | MA/M12/ms21/_86_/D
+     700* |       0 |     645 |        8 |     42 |    10 |    +0.0% |  -76.757 |    -1758.2 | -1392696.6 |  32931 | MA/M22/ms28/_72_/D
+     710* |       0 |     652 |        8 |     45 |    10 |    +0.0% |  -76.207 |    -1752.0 | -1384918.0 |  32931 | MA/M13/ms27/_72_/D
+     720* |       0 |     658 |        8 |     49 |    10 |    +0.0% |  -75.937 |    -1747.3 | -1377278.9 |  32931 | MA/M2/ms3/_66_/D
+     730* |       0 |     663 |        8 |     52 |    12 |    +0.0% |  -75.226 |    -1745.7 | -1371259.4 |  32931 | MA/M2/ms7/_77_/D
+     740* |       0 |     668 |       12 |     55 |    13 |    +0.0% |  -74.619 |    -1667.7 | -1356364.5 |  32931 | MA/M3/ms25/_69_/D
+     750* |       0 |     674 |       12 |     58 |    14 |    +0.0% |  -74.170 |    -1661.7 | -1349315.4 |  32931 | MA/M23/ms26/_85_/D
+     760* |       0 |     680 |       12 |     61 |    15 |    +0.0% |  -73.299 |    -1656.2 | -1338930.5 |  32931 | MA/M7/ms19/_74_/D
+     770* |       0 |     687 |       16 |     63 |    15 |    +0.1% |  -72.492 |    -1612.9 | -1304985.1 |  32931 | MA/M23/ms31/_67_/D
+     780* |       0 |     692 |       20 |     67 |    15 |    +0.1% |  -71.516 |    -1569.3 | -1204409.0 |  32931 | MA/M7/ms7/_68_/D
+     790* |       0 |     695 |       20 |     73 |    16 |    +0.1% |  -70.302 |    -1566.0 | -1199917.4 |  32931 | MA/M25/ms31/_82_/D
+     800* |       0 |     697 |       20 |     81 |    16 |    +0.1% |  -69.927 |    -1564.8 | -1196873.4 |  32931 | MA/M25/ms21/_82_/D
+     810* |       0 |     701 |       20 |     86 |    17 |    +0.1% |  -69.455 |    -1558.9 | -1190374.4 |  32931 | MA/M22/ms5/_68_/D
+     820* |       0 |     704 |       20 |     93 |    17 |    +0.1% |  -68.470 |    -1555.4 | -1180154.0 |  32931 | MA/M15/ms19/_68_/D
+     830* |       0 |     711 |       20 |     96 |    17 |    +0.1% |  -68.086 |    -1553.2 | -1158842.5 |  32931 | MA/M25/ms1/_80_/D
+     840* |       0 |     713 |       22 |    103 |    17 |    +0.1% |  -66.752 |    -1543.1 | -1115049.9 |  32931 | _345_/D
+     850* |       0 |     721 |       22 |    104 |    18 |    +0.1% |  -65.453 |    -1538.0 | -1100301.4 |  32931 | MA/M3/ms24/_69_/D
+     860* |       0 |     730 |       22 |    105 |    18 |    +0.1% |  -64.886 |    -1530.7 | -1091998.8 |  32931 | MA/M18/ms6/_90_/D
+     870* |       0 |     734 |       22 |    110 |    19 |    +0.1% |  -64.419 |    -1529.1 | -1086458.1 |  32931 | MA/M18/ms14/_93_/D
+     880* |       0 |     736 |       22 |    117 |    20 |    +0.1% |  -63.997 |    -1528.2 | -1083723.0 |  32931 | MA/M4/ms9/_95_/D
+     890* |       0 |     741 |       24 |    120 |    21 |    +0.1% |  -63.699 |    -1511.8 | -1062216.8 |  32931 | MA/M9/ms9/_89_/D
+     900* |       0 |     749 |       24 |    122 |    21 |    +0.1% |  -64.032 |    -1509.8 | -1047833.1 |  32931 | MA/M3/ms23/_84_/D
+     910* |       0 |     753 |       24 |    127 |    22 |    +0.1% |  -62.299 |    -1507.5 | -1043136.3 |  32931 | MA/M30/ms29/_93_/D
+     920* |       0 |     761 |       25 |    128 |    22 |    +0.1% |  -61.435 |    -1500.2 | -1003887.2 |  32931 | MA/M3/ms25/_64_/D
+     930* |       0 |     769 |       25 |    130 |    22 |    +0.1% |  -60.581 |    -1498.5 |  -996783.6 |  32931 | MA/M24/ms7/_77_/D
+     940* |       0 |     776 |       25 |    133 |    22 |    +0.1% |  -59.970 |    -1494.0 |  -989170.3 |  32931 | MA/M30/ms24/_73_/D
+     950* |       0 |     783 |       25 |    135 |    23 |    +0.1% |  -59.884 |    -1495.0 |  -982457.6 |  32931 | MA/M15/ms19/_68_/D
+     960* |       0 |     792 |       26 |    135 |    23 |    +0.1% |  -59.711 |    -1491.1 |  -918755.0 |  32931 | MA/M29/ms26/_81_/D
+     970* |       0 |     800 |       26 |    137 |    23 |    +0.1% |  -60.223 |    -1495.0 |  -929753.5 |  32931 | MA/M25/ms10/_80_/D
+     980* |       0 |     801 |       26 |    145 |    24 |    +0.1% |  -59.368 |    -1488.6 |  -927567.1 |  32931 | MA/M16/ms21/_65_/D
+     990* |       0 |     804 |       26 |    151 |    25 |    +0.1% |  -60.023 |    -1489.6 |  -933320.7 |  32931 | MA/M21/ms19/_88_/D
+    1000* |       0 |     806 |       29 |    156 |    27 |    +0.1% |  -58.602 |    -1471.3 |  -830208.0 |  32931 | MA/M21/ms21/_81_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1010* |       0 |     811 |       29 |    160 |    28 |    +0.1% |  -57.736 |    -1469.0 |  -814109.0 |  32931 | MA/M16/ms8/_88_/D
+    1020* |       0 |     811 |       30 |    166 |    31 |    +0.1% |  -56.659 |    -1465.2 |  -812868.9 |  32931 | MA/M23/ms26/_85_/D
+    1030* |       0 |     811 |       31 |    175 |    31 |    +0.1% |  -55.863 |    -1464.0 |  -809923.2 |  32931 | MA/M16/ms1/_90_/D
+    1040* |       0 |     815 |       45 |    178 |    31 |    +0.1% |  -54.852 |    -1447.0 |  -807848.2 |  32931 | MA/M23/ms23/_85_/D
+    1050* |       0 |     818 |       54 |    181 |    32 |    +0.1% |  -54.261 |    -1442.5 |  -805886.4 |  32931 | MA/M25/ms8/_69_/D
+    1060* |       0 |     824 |       56 |    184 |    32 |    +0.1% |  -53.820 |    -1438.9 |  -802299.4 |  32931 | MA/M23/ms2/_84_/D
+    1070* |       0 |     827 |       56 |    190 |    33 |    +0.1% |  -53.286 |    -1437.2 |  -798971.6 |  32931 | MA/M23/ms3/_84_/D
+    1080* |       0 |     829 |       56 |    198 |    33 |    +0.1% |  -53.107 |    -1435.1 |  -795647.3 |  32931 | MA/M29/ms29/_81_/D
+    1090* |       0 |     833 |       61 |    202 |    34 |    +0.1% |  -52.608 |    -1434.3 |  -792876.9 |  32931 | MA/M23/ms31/_86_/D
+    1100* |       0 |     838 |       70 |    204 |    35 |    +0.1% |  -52.294 |    -1431.2 |  -795403.9 |  32931 | MA/M23/ms27/_64_/D
+    1110* |       0 |     842 |       75 |    206 |    37 |    +0.1% |  -51.830 |    -1423.8 |  -741052.8 |  32931 | MA/M17/ms15/_93_/D
+    1117* |       0 |     842 |       83 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -740145.0 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1120* |       0 |     844 |       83 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -740145.0 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1130* |       0 |     854 |       83 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -740145.0 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1140* |       0 |     864 |       83 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -740145.0 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1150* |       0 |     874 |       83 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -740145.0 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1160* |       0 |     884 |       83 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -740145.0 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1168* |       0 |     842 |       83 |    208 |    38 |    +0.1% |  -53.876 |    -1424.8 |  -757163.2 |  32931 | MA/M17/ms12/_89_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1170* |       0 |     843 |       83 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -740145.0 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1180* |       0 |     853 |       83 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -740145.0 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1190* |       0 |     863 |       83 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -740145.0 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1200* |       0 |     873 |       83 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -740145.0 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1210* |       0 |     883 |       83 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -740145.0 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1220* |       0 |     893 |       83 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -740145.0 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1220* |       0 |     843 |       83 |    208 |    38 |    +0.1% |  -53.876 |    -1424.8 |  -757163.2 |  32931 | MA/M17/ms12/_89_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1230* |       0 |     851 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1240* |       0 |     861 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1250* |       0 |     871 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1260* |       0 |     881 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1270* |       0 |     891 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1273* |       0 |     844 |       88 |    208 |    38 |    +0.1% |  -53.876 |    -1424.8 |  -756989.4 |  32931 | MA/M17/ms12/_89_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1280* |       0 |     850 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1290* |       0 |     860 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1300* |       0 |     870 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  32931 | MA/M23/ms6/_84_/D
+    1300* |       0 |     845 |       88 |    208 |    38 |    +0.1% |  -53.876 |    -1424.8 |  -756989.4 |  32931 | MA/M17/ms12/_89_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1310* |       0 |     854 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1320* |       0 |     864 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1330* |       0 |     874 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1340* |       0 |     884 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1350* |       0 |     894 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1352* |       0 |     846 |       88 |    208 |    38 |    +0.1% |  -53.876 |    -1424.8 |  -756989.4 |  32931 | MA/M17/ms12/_89_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1360* |       0 |     853 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1370* |       0 |     863 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1380* |       0 |     873 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1390* |       0 |     883 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  32931 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1400* |       0 |     893 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  32931 | MA/M23/ms6/_84_/D
+    1400* |       0 |     847 |       88 |    208 |    38 |    +0.1% |  -53.876 |    -1424.8 |  -756989.4 |  32931 | MA/M17/ms12/_89_/D
+    1400* |       0 |     847 |       88 |    208 |    38 |    +0.1% |  -53.876 |    -1424.8 |  -756989.4 |  32931 | MA/M17/ms12/_89_/D
+    1400+ |       0 |     847 |       88 |    208 |    38 |    +0.1% |  -53.876 |    -1424.8 |  -756989.4 |  31405 | MA/M17/ms12/_89_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1410+ |       0 |     856 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1410+ |       0 |     857 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1420+ |       0 |     866 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1420+ |       0 |     867 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  31405 | MA/M23/ms6/_84_/D
+    1421+ |       0 |     867 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739971.1 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1430+ |       0 |     875 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739696.6 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1431+ |       0 |     877 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739696.6 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1440+ |       0 |     885 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739696.6 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1441+ |       0 |     887 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739696.6 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1450+ |       0 |     895 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739696.6 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1451+ |       0 |     897 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739696.6 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1460+ |       0 |     905 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739696.6 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1461+ |       0 |     907 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739696.6 |  31405 | MA/M23/ms6/_84_/D
+    1463+ |       0 |     908 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739420.5 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1470+ |       0 |     914 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739420.5 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1473+ |       0 |     918 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739420.5 |  31405 | MA/M23/ms6/_84_/D
+    1474+ |       0 |     918 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739420.5 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1480+ |       0 |     923 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739420.5 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1484+ |       0 |     928 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739420.5 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1490+ |       0 |     933 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739420.5 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1494+ |       0 |     938 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739420.5 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1500+ |       0 |     943 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739420.5 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1510+ |       0 |     952 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739420.5 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1510+ |       0 |     953 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739420.5 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1520+ |       0 |     962 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739420.5 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1520+ |       0 |     963 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739420.5 |  31405 | MA/M23/ms6/_84_/D
+    1522+ |       0 |     964 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739145.8 |  31405 | MA/M23/ms6/_84_/D
+    1523+ |       0 |     964 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -739145.8 |  31405 | MA/M23/ms6/_84_/D
+    1525+ |       0 |     965 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -738861.7 |  31405 | MA/M23/ms6/_84_/D
+    1527+ |       0 |     966 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -734088.2 |  31405 | MA/M23/ms6/_84_/D
+    1529+ |       0 |     967 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -733556.1 |  31405 | MA/M23/ms6/_84_/D
+    1530+ |       0 |     967 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -733556.1 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1539+ |       0 |     977 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -733556.1 |  31405 | MA/M23/ms6/_84_/D
+    1540+ |       0 |     977 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -733556.1 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1549+ |       0 |     987 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -733556.1 |  31405 | MA/M23/ms6/_84_/D
+    1550+ |       0 |     987 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -733556.1 |  31405 | MA/M23/ms6/_84_/D
+    1550+ |       0 |     987 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -733556.1 |  31405 | MA/M23/ms6/_84_/D
+    1552+ |       0 |     988 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -733285.8 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1560+ |       0 |     995 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -733285.8 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1562+ |       0 |     998 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -733285.8 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1570+ |       0 |    1005 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -733285.8 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1572+ |       0 |    1008 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -733285.8 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1580+ |       0 |    1015 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -733285.8 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1582+ |       0 |    1018 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -733285.8 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1590+ |       0 |    1025 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -733285.8 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1592+ |       0 |    1028 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -733285.8 |  31405 | MA/M23/ms6/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+    1600+ |       0 |    1035 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -733285.8 |  31405 | MA/M23/ms6/_84_/D
+    final |       0 |    1035 |       88 |    208 |    38 |    +0.1% |  -51.597 |    -1422.5 |  -733285.8 |  31342 | MA/M23/ms6/_84_/D
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0040] Inserted 88 buffers.
+[INFO RSZ-0051] Resized 1035 instances: 1035 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 38 instances.
+[INFO RSZ-0049] Cloned 208 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0505] Runtime: 147.71s
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove
+[INFO RSZ-0094] Found 31342 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 31342 out of 31342 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% |  -51.597 |    -1422.5 |  -733285.8 |  31342 | MA/M23/ms6/_84_/D
+      10* |       0 |       0 |       13 |      3 |     3 |    +0.0% |  -50.718 |    -1407.2 |  -731311.2 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+      20* |       0 |       3 |       25 |      4 |     5 |    +0.0% |  -51.098 |    -1407.9 |  -730000.3 |  31342 | MA/M23/ms30/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+      30* |       0 |      13 |       25 |      4 |     5 |    +0.0% |  -51.098 |    -1407.9 |  -730000.3 |  31342 | MA/M23/ms30/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+      40* |       0 |      23 |       25 |      4 |     5 |    +0.0% |  -51.098 |    -1407.9 |  -730000.3 |  31342 | MA/M23/ms30/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+      50* |       0 |      33 |       25 |      4 |     5 |    +0.0% |  -51.098 |    -1407.9 |  -730000.3 |  31342 | MA/M23/ms30/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+      60* |       0 |      43 |       25 |      4 |     5 |    +0.0% |  -51.098 |    -1407.9 |  -730000.3 |  31342 | MA/M23/ms30/_84_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+      60* |       0 |       0 |       13 |      3 |     3 |    +0.0% |  -52.942 |    -1409.5 |  -747991.6 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+      70* |       0 |       8 |       13 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -731742.6 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+      80* |       0 |      18 |       13 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -731742.6 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+      90* |       0 |      28 |       13 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -731742.6 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     100* |       0 |      38 |       13 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -731742.6 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     110* |       0 |      48 |       13 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -731742.6 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     112* |       0 |       1 |       13 |      3 |     3 |    +0.0% |  -52.942 |    -1409.5 |  -747991.6 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     120* |       0 |       5 |       15 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730734.6 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     130* |       0 |      15 |       15 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730734.6 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     140* |       0 |      25 |       15 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730734.6 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     150* |       0 |      35 |       15 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730734.6 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     160* |       0 |      45 |       15 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730734.6 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     167* |       0 |       2 |       15 |      3 |     4 |    +0.0% |  -52.942 |    -1409.5 |  -747412.1 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     170* |       0 |       4 |       15 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730734.6 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     180* |       0 |      14 |       15 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730734.6 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     190* |       0 |      24 |       15 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730734.6 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     200* |       0 |      34 |       15 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730734.6 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     210* |       0 |      44 |       15 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730734.6 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     219* |       0 |       3 |       15 |      3 |     4 |    +0.0% |  -52.942 |    -1409.5 |  -747412.1 |  31342 | MA/M23/ms25/_85_/D
+     220* |       0 |       3 |       15 |      3 |     4 |    +0.0% |  -52.942 |    -1409.5 |  -747412.1 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     230* |       0 |      12 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     240* |       0 |      22 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     250* |       0 |      32 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     260* |       0 |      42 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     270* |       0 |      52 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     272* |       0 |       4 |       21 |      3 |     4 |    +0.0% |  -52.942 |    -1409.5 |  -747237.5 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     280* |       0 |      11 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     290* |       0 |      21 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     300* |       0 |      31 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     310* |       0 |      41 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     320* |       0 |      51 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     324* |       0 |       5 |       21 |      3 |     4 |    +0.0% |  -52.942 |    -1409.5 |  -747237.5 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     330* |       0 |      10 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     340* |       0 |      20 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     350* |       0 |      30 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     360* |       0 |      40 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     370* |       0 |      50 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     376* |       0 |       6 |       21 |      3 |     4 |    +0.0% |  -52.942 |    -1409.5 |  -747237.5 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     380* |       0 |       9 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     390* |       0 |      19 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     400* |       0 |      29 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     410* |       0 |      39 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     420* |       0 |      49 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     428* |       0 |       7 |       21 |      3 |     4 |    +0.0% |  -52.942 |    -1409.5 |  -747237.5 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     430* |       0 |       8 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     440* |       0 |      18 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     450* |       0 |      28 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     460* |       0 |      38 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     470* |       0 |      48 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     480* |       0 |      58 |       21 |      3 |     4 |    +0.0% |  -50.718 |    -1407.2 |  -730560.0 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     480* |       0 |       8 |       21 |      3 |     4 |    +0.0% |  -52.942 |    -1409.5 |  -747237.5 |  31342 | MA/M23/ms25/_85_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     490* |       0 |      16 |       25 |      3 |     4 |    +0.0% |  -50.660 |    -1407.2 |  -730397.9 |  31342 | MA/M23/ms19/_82_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     500* |       0 |      26 |       25 |      3 |     4 |    +0.0% |  -50.660 |    -1407.2 |  -730397.9 |  31342 | MA/M23/ms19/_82_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     510* |       0 |      36 |       25 |      3 |     4 |    +0.0% |  -50.660 |    -1407.2 |  -730397.9 |  31342 | MA/M23/ms19/_82_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     520* |       0 |      46 |       25 |      3 |     4 |    +0.0% |  -50.660 |    -1407.2 |  -730397.9 |  31342 | MA/M23/ms19/_82_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     530* |       0 |      56 |       25 |      3 |     4 |    +0.0% |  -50.660 |    -1407.2 |  -730397.9 |  31342 | MA/M23/ms19/_82_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     533* |       0 |       9 |       25 |      3 |     4 |    +0.0% |  -52.884 |    -1409.4 |  -747075.4 |  31342 | MA/M23/ms19/_82_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     540* |       0 |      14 |       28 |      3 |     4 |    +0.0% |  -50.352 |    -1406.8 |  -730226.0 |  31342 | MA/M15/ms19/_68_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     550* |       0 |      24 |       28 |      3 |     4 |    +0.0% |  -50.352 |    -1406.8 |  -730226.0 |  31342 | MA/M15/ms19/_68_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+     560* |       0 |      34 |       28 |      3 |     4 |    +0.0% |  -50.352 |    -1406.8 |  -730226.0 |  31342 | MA/M15/ms19/_68_/D
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] Failed(termSize) to swap: INV_X12 -> INV_X16 MA/d/_21_
+[WARNING ODB-0045] message limit (1000) reached. This message will no longer print.
+     570* |       0 |      44 |       28 |      3 |     4 |    +0.0% |  -50.352 |    -1406.8 |  -730226.0 |  31342 | MA/M15/ms19/_68_/D
+     580* |       0 |      54 |       28 |      3 |     4 |    +0.0% |  -50.352 |    -1406.8 |  -730226.0 |  31342 | MA/M15/ms19/_68_/D
+     586* |       0 |      10 |       28 |      3 |     4 |    +0.0% |  -52.536 |    -1409.1 |  -746903.6 |  31342 | MA/M17/ms13/_71_/D
+     590* |       0 |      11 |       29 |      3 |     5 |    +0.0% |  -52.536 |    -1400.9 |  -746818.9 |  31342 | MA/M17/ms13/_71_/D
+     600* |       0 |      11 |       38 |      5 |     5 |    +0.0% |  -52.536 |    -1385.8 |  -746832.2 |  31342 | MA/M17/ms13/_71_/D
+     603* |       0 |      12 |       39 |      6 |     5 |    +0.0% |  -52.536 |    -1385.8 |  -746825.5 |  31342 | MA/M17/ms13/_71_/D
+     610* |       0 |      16 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     620* |       0 |      26 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     630* |       0 |      36 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     640* |       0 |      46 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     650* |       0 |      56 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     657* |       0 |      13 |       45 |      7 |     5 |    +0.0% |  -52.536 |    -1385.8 |  -746489.8 |  31342 | MA/M17/ms13/_71_/D
+     660* |       0 |      15 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     670* |       0 |      25 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     680* |       0 |      35 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     690* |       0 |      45 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     700* |       0 |      55 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     709* |       0 |      14 |       45 |      7 |     5 |    +0.0% |  -52.536 |    -1385.8 |  -746489.8 |  31342 | MA/M17/ms13/_71_/D
+     710* |       0 |      14 |       45 |      7 |     5 |    +0.0% |  -52.536 |    -1385.8 |  -746489.8 |  31342 | MA/M17/ms13/_71_/D
+     720* |       0 |      24 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     730* |       0 |      34 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     740* |       0 |      44 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     750* |       0 |      54 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     760* |       0 |      64 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     761* |       0 |      15 |       45 |      7 |     5 |    +0.0% |  -52.536 |    -1385.8 |  -746489.8 |  31342 | MA/M17/ms13/_71_/D
+     770* |       0 |      23 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     780* |       0 |      33 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     790* |       0 |      43 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     800* |       0 |      53 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     810* |       0 |      63 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     813* |       0 |      16 |       45 |      7 |     5 |    +0.0% |  -52.536 |    -1385.8 |  -746489.8 |  31342 | MA/M17/ms13/_71_/D
+     820* |       0 |      22 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     830* |       0 |      32 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     840* |       0 |      42 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     850* |       0 |      52 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     860* |       0 |      62 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     865* |       0 |      17 |       45 |      7 |     5 |    +0.0% |  -52.536 |    -1385.8 |  -746489.8 |  31342 | MA/M17/ms13/_71_/D
+     870* |       0 |      21 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     880* |       0 |      31 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     890* |       0 |      41 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     900* |       0 |      51 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     910* |       0 |      61 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     917* |       0 |      18 |       45 |      7 |     5 |    +0.0% |  -52.536 |    -1385.8 |  -746489.8 |  31342 | MA/M17/ms13/_71_/D
+     920* |       0 |      20 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     930* |       0 |      30 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     940* |       0 |      40 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     950* |       0 |      50 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     960* |       0 |      60 |       45 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729812.3 |  31342 | MA/M15/ms19/_68_/D
+     969* |       0 |      19 |       45 |      7 |     5 |    +0.0% |  -52.536 |    -1385.8 |  -746489.8 |  31342 | MA/M17/ms13/_71_/D
+     970* |       0 |      19 |       45 |      7 |     5 |    +0.0% |  -52.536 |    -1385.8 |  -746489.8 |  31342 | MA/M17/ms13/_71_/D
+     980* |       0 |      28 |       49 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729413.2 |  31342 | MA/M15/ms19/_68_/D
+     990* |       0 |      38 |       49 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729413.2 |  31342 | MA/M15/ms19/_68_/D
+    1000* |       0 |      48 |       49 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729413.2 |  31342 | MA/M15/ms19/_68_/D
+    1010* |       0 |      58 |       49 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729413.2 |  31342 | MA/M15/ms19/_68_/D
+    1020* |       0 |      68 |       49 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729413.2 |  31342 | MA/M15/ms19/_68_/D
+    1023* |       0 |      21 |       49 |      7 |     5 |    +0.0% |  -52.536 |    -1385.8 |  -746090.7 |  31342 | MA/M17/ms13/_71_/D
+    1030* |       0 |      26 |       51 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729247.2 |  31342 | MA/M15/ms19/_68_/D
+    1040* |       0 |      36 |       51 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729247.2 |  31342 | MA/M15/ms19/_68_/D
+    1050* |       0 |      46 |       51 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729247.2 |  31342 | MA/M15/ms19/_68_/D
+    1060* |       0 |      56 |       51 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729247.2 |  31342 | MA/M15/ms19/_68_/D
+    1070* |       0 |      66 |       51 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -729247.2 |  31342 | MA/M15/ms19/_68_/D
+    1076* |       0 |      22 |       51 |      7 |     5 |    +0.0% |  -52.536 |    -1385.8 |  -745924.8 |  31342 | MA/M17/ms13/_71_/D
+    1080* |       0 |      24 |       57 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -728868.2 |  31342 | MA/M15/ms19/_68_/D
+    1090* |       0 |      34 |       57 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -728868.2 |  31342 | MA/M15/ms19/_68_/D
+    1100* |       0 |      44 |       57 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -728868.2 |  31342 | MA/M15/ms19/_68_/D
+    1110* |       0 |      54 |       57 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -728868.2 |  31342 | MA/M15/ms19/_68_/D
+    1120* |       0 |      64 |       57 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -728868.2 |  31342 | MA/M15/ms19/_68_/D
+    1130* |       0 |      74 |       57 |      7 |     5 |    +0.0% |  -50.352 |    -1383.4 |  -728868.2 |  31342 | MA/M15/ms19/_68_/D
+    1130* |       0 |      24 |       57 |      7 |     5 |    +0.0% |  -52.536 |    -1385.8 |  -745545.8 |  31342 | MA/M17/ms13/_71_/D
+    1140* |       0 |      29 |       63 |      7 |     7 |    +0.0% |  -51.215 |    -1386.1 |  -734918.2 |  31342 | MA/M17/ms13/_71_/D
+    1150* |       0 |      39 |       63 |      7 |     7 |    +0.0% |  -51.215 |    -1386.1 |  -734918.2 |  31342 | MA/M17/ms13/_71_/D
+    1160* |       0 |      49 |       63 |      7 |     7 |    +0.0% |  -51.215 |    -1386.1 |  -734918.2 |  31342 | MA/M17/ms13/_71_/D
+    1170* |       0 |      59 |       63 |      7 |     7 |    +0.0% |  -51.215 |    -1386.1 |  -734918.2 |  31342 | MA/M17/ms13/_71_/D
+    1180* |       0 |      69 |       63 |      7 |     7 |    +0.0% |  -51.215 |    -1386.1 |  -734918.2 |  31342 | MA/M17/ms13/_71_/D
+    1189* |       0 |      28 |       63 |      7 |     7 |    +0.0% |  -53.595 |    -1388.6 |  -751323.1 |  31342 | MA/M17/ms13/_71_/D
+    1190* |       0 |      28 |       63 |      7 |     7 |    +0.0% |  -53.595 |    -1388.6 |  -751323.1 |  31342 | MA/M17/ms13/_71_/D
+    1200* |       0 |      31 |       69 |      9 |     8 |    +0.0% |  -53.595 |    -1366.6 |  -646191.8 |  31342 | MA/M17/ms13/_71_/D
+    1210* |       0 |      34 |       77 |      9 |    11 |    +0.0% |  -53.595 |    -1330.0 |  -468992.6 |  31342 | MA/M17/ms13/_71_/D
+    1220* |       0 |      40 |       83 |     10 |    12 |    +0.0% |  -53.619 |    -1329.6 |  -482420.3 |  31342 | MA/M17/ms13/_71_/D
+    1226* |       0 |      38 |       82 |      9 |    11 |    +0.0% |  -53.595 |    -1328.7 |  -471288.0 |  31342 | MA/M17/ms13/_71_/D
+    1230* |       0 |      41 |       82 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452879.2 |  31342 | MA/M17/ms13/_71_/D
+    1240* |       0 |      51 |       82 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452879.2 |  31342 | MA/M17/ms13/_71_/D
+    1250* |       0 |      61 |       82 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452879.2 |  31342 | MA/M17/ms13/_71_/D
+    1260* |       0 |      71 |       82 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452879.2 |  31342 | MA/M17/ms13/_71_/D
+    1270* |       0 |      81 |       82 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452879.2 |  31342 | MA/M17/ms13/_71_/D
+    1278* |       0 |      39 |       82 |      9 |    11 |    +0.0% |  -53.595 |    -1328.7 |  -471288.4 |  31342 | MA/M17/ms13/_71_/D
+    1280* |       0 |      40 |       82 |      9 |    11 |    +0.0% |  -53.595 |    -1328.7 |  -471010.9 |  31342 | MA/M17/ms13/_71_/D
+    1290* |       0 |      49 |       85 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452486.6 |  31342 | MA/M17/ms13/_71_/D
+    1300* |       0 |      59 |       85 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452486.6 |  31342 | MA/M17/ms13/_71_/D
+    1310* |       0 |      69 |       85 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452486.6 |  31342 | MA/M17/ms13/_71_/D
+    1320* |       0 |      79 |       85 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452486.6 |  31342 | MA/M17/ms13/_71_/D
+    1330* |       0 |      89 |       85 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452486.6 |  31342 | MA/M17/ms13/_71_/D
+    1332* |       0 |      41 |       85 |      9 |    11 |    +0.0% |  -53.595 |    -1328.7 |  -470895.8 |  31342 | MA/M17/ms13/_71_/D
+    1340* |       0 |      47 |       91 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452126.4 |  31342 | MA/M17/ms13/_71_/D
+    1350* |       0 |      57 |       91 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452126.4 |  31342 | MA/M17/ms13/_71_/D
+    1360* |       0 |      67 |       91 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452126.4 |  31342 | MA/M17/ms13/_71_/D
+    1370* |       0 |      77 |       91 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452126.4 |  31342 | MA/M17/ms13/_71_/D
+    1380* |       0 |      87 |       91 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452126.4 |  31342 | MA/M17/ms13/_71_/D
+    1386* |       0 |      43 |       91 |      9 |    11 |    +0.0% |  -53.595 |    -1328.7 |  -470535.6 |  31342 | MA/M17/ms13/_71_/D
+    1390* |       0 |      46 |       91 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452126.4 |  31342 | MA/M17/ms13/_71_/D
+    1400* |       0 |      56 |       91 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452126.4 |  31342 | MA/M17/ms13/_71_/D
+    1410* |       0 |      66 |       91 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452126.4 |  31342 | MA/M17/ms13/_71_/D
+    1420* |       0 |      76 |       91 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452126.4 |  31342 | MA/M17/ms13/_71_/D
+    1430* |       0 |      86 |       91 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452126.4 |  31342 | MA/M17/ms13/_71_/D
+    1438* |       0 |      44 |       91 |      9 |    11 |    +0.0% |  -53.595 |    -1328.7 |  -470535.6 |  31342 | MA/M17/ms13/_71_/D
+    1440* |       0 |      45 |       91 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452126.4 |  31342 | MA/M17/ms13/_71_/D
+    1450* |       0 |      55 |       91 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452126.4 |  31342 | MA/M17/ms13/_71_/D
+    1460* |       0 |      65 |       91 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452126.4 |  31342 | MA/M17/ms13/_71_/D
+    1470* |       0 |      75 |       91 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452126.4 |  31342 | MA/M17/ms13/_71_/D
+    1480* |       0 |      85 |       91 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452126.4 |  31342 | MA/M17/ms13/_71_/D
+    1490* |       0 |      95 |       91 |      9 |    11 |    +0.0% |  -51.215 |    -1326.4 |  -452126.4 |  31342 | MA/M17/ms13/_71_/D
+    1490* |       0 |      45 |       91 |      9 |    11 |    +0.0% |  -53.595 |    -1328.7 |  -470535.6 |  31342 | MA/M17/ms13/_71_/D
+    1500* |       0 |      50 |       94 |     10 |    11 |    +0.0% |  -53.595 |    -1333.1 |  -481250.1 |  31342 | MA/M17/ms13/_71_/D
+    1500* |       0 |      50 |       94 |     10 |    11 |    +0.0% |  -53.595 |    -1333.1 |  -481250.1 |  31342 | MA/M17/ms13/_71_/D
+    1510* |       0 |      59 |       94 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -463050.7 |  31342 | MA/M17/ms13/_71_/D
+    1520* |       0 |      69 |       94 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -463050.7 |  31342 | MA/M17/ms13/_71_/D
+    1530* |       0 |      79 |       94 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -463050.7 |  31342 | MA/M17/ms13/_71_/D
+    1540* |       0 |      89 |       94 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -463050.7 |  31342 | MA/M17/ms13/_71_/D
+    1550* |       0 |      99 |       94 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -463050.7 |  31342 | MA/M17/ms13/_71_/D
+    1552* |       0 |      51 |       94 |     10 |    11 |    +0.0% |  -53.595 |    -1333.1 |  -481250.1 |  31342 | MA/M17/ms13/_71_/D
+    1560* |       0 |      58 |       94 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -463050.7 |  31342 | MA/M17/ms13/_71_/D
+    1570* |       0 |      68 |       94 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -463050.7 |  31342 | MA/M17/ms13/_71_/D
+    1580* |       0 |      78 |       94 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -463050.7 |  31342 | MA/M17/ms13/_71_/D
+    1590* |       0 |      88 |       94 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -463050.7 |  31342 | MA/M17/ms13/_71_/D
+    1600* |       0 |      98 |       94 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -463050.7 |  31342 | MA/M17/ms13/_71_/D
+    1604* |       0 |      52 |       94 |     10 |    11 |    +0.0% |  -53.595 |    -1333.1 |  -481250.1 |  31342 | MA/M17/ms13/_71_/D
+    1610* |       0 |      57 |       94 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -463050.7 |  31342 | MA/M17/ms13/_71_/D
+    1620* |       0 |      67 |       94 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -463050.7 |  31342 | MA/M17/ms13/_71_/D
+    1630* |       0 |      77 |       94 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -463050.7 |  31342 | MA/M17/ms13/_71_/D
+    1640* |       0 |      87 |       94 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -463050.7 |  31342 | MA/M17/ms13/_71_/D
+    1650* |       0 |      97 |       94 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -463050.7 |  31342 | MA/M17/ms13/_71_/D
+    1656* |       0 |      53 |       94 |     10 |    11 |    +0.0% |  -53.595 |    -1333.1 |  -481250.1 |  31342 | MA/M17/ms13/_71_/D
+    1660* |       0 |      55 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1670* |       0 |      65 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1680* |       0 |      75 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1690* |       0 |      85 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1700* |       0 |      95 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1709* |       0 |      54 |       97 |     10 |    11 |    +0.0% |  -53.595 |    -1333.1 |  -481093.3 |  31342 | MA/M17/ms13/_71_/D
+    1710* |       0 |      54 |       97 |     10 |    11 |    +0.0% |  -53.595 |    -1333.1 |  -481093.3 |  31342 | MA/M17/ms13/_71_/D
+    1720* |       0 |      64 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1730* |       0 |      74 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1740* |       0 |      84 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1750* |       0 |      94 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1760* |       0 |     104 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1761* |       0 |      55 |       97 |     10 |    11 |    +0.0% |  -53.595 |    -1333.1 |  -481093.3 |  31342 | MA/M17/ms13/_71_/D
+    1770* |       0 |      63 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1780* |       0 |      73 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1790* |       0 |      83 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1800* |       0 |      93 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1800* |       0 |      56 |       97 |     10 |    11 |    +0.0% |  -53.595 |    -1333.1 |  -481093.3 |  31342 | MA/M17/ms13/_71_/D
+    1810* |       0 |      65 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1820* |       0 |      75 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1830* |       0 |      85 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1840* |       0 |      95 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1850* |       0 |     105 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1852* |       0 |      57 |       97 |     10 |    11 |    +0.0% |  -53.595 |    -1333.1 |  -481093.3 |  31342 | MA/M17/ms13/_71_/D
+    1860* |       0 |      64 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1870* |       0 |      74 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1880* |       0 |      84 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1890* |       0 |      94 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1900* |       0 |     104 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  31342 | MA/M17/ms13/_71_/D
+    1900* |       0 |      58 |       97 |     10 |    11 |    +0.0% |  -53.595 |    -1333.1 |  -481093.3 |  31342 | MA/M17/ms13/_71_/D
+    1900* |       0 |      58 |       97 |     10 |    11 |    +0.0% |  -53.595 |    -1333.1 |  -481093.3 |  31342 | MA/M17/ms13/_71_/D
+    1900+ |       0 |      58 |       97 |     10 |    11 |    +0.0% |  -53.595 |    -1333.1 |  -481093.3 |  25110 | MA/M17/ms13/_71_/D
+    1910+ |       0 |      67 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    1910+ |       0 |      68 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    1920+ |       0 |      77 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    1920+ |       0 |      78 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    1930+ |       0 |      87 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    1930+ |       0 |      88 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    1940+ |       0 |      97 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    1940+ |       0 |      98 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    1950+ |       0 |     107 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    1950+ |       0 |     108 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    1960+ |       0 |     117 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    1960+ |       0 |     118 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    1970+ |       0 |     127 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    1970+ |       0 |     128 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    1980+ |       0 |     137 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    1980+ |       0 |     138 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    1990+ |       0 |     147 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    1990+ |       0 |     148 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    2000+ |       0 |     157 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    2010+ |       0 |     166 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    2010+ |       0 |     167 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    2020+ |       0 |     176 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    2020+ |       0 |     177 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    2030+ |       0 |     186 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    2030+ |       0 |     187 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    2040+ |       0 |     196 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    2040+ |       0 |     197 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    2050+ |       0 |     206 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    2050+ |       0 |     207 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    2060+ |       0 |     216 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    2060+ |       0 |     217 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462894.0 |  25110 | MA/M17/ms13/_71_/D
+    2070+ |       0 |     226 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462608.1 |  25110 | MA/M17/ms13/_71_/D
+    2070+ |       0 |     227 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462608.1 |  25110 | MA/M17/ms13/_71_/D
+    2080+ |       0 |     236 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462608.1 |  25110 | MA/M17/ms13/_71_/D
+    2080+ |       0 |     237 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462608.1 |  25110 | MA/M17/ms13/_71_/D
+    2090+ |       0 |     246 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462608.1 |  25110 | MA/M17/ms13/_71_/D
+    2090+ |       0 |     247 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462608.1 |  25110 | MA/M17/ms13/_71_/D
+    2100+ |       0 |     256 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462608.1 |  25110 | MA/M17/ms13/_71_/D
+    final |       0 |     256 |       97 |     10 |    11 |    +0.0% |  -51.215 |    -1330.7 |  -462608.1 |  24959 | MA/M17/ms13/_71_/D
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0040] Inserted 97 buffers.
+[INFO RSZ-0051] Resized 256 instances: 256 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 11 instances.
+[INFO RSZ-0049] Cloned 10 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0505] Runtime: 146.28s
+[INFO RSZ-0046] Found 10 endpoints with hold violations.
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   | Endpoint
+--------------------------------------------------------------------------------------
+        0 |       0 |       0 |            0 |    +0.0% |  -4.714 | -23.127 | MA/_333_/D
+       10 |       0 |      12 |            0 |    +0.0% |  -0.123 |  -0.123 | MA/_324_/D
+    final |       0 |      13 |            0 |    +0.0% |   0.239 |   0.000 | OD/_635_/D
+--------------------------------------------------------------------------------------
+[INFO RSZ-0032] Inserted 13 hold buffers.
+[INFO RSZ-0506] Runtime: 1.15s
+[INFO DPL-0006] Core area: 308637.94 um^2
+[INFO DPL-0007] Movable instances area: 115314.38 um^2
+[INFO DPL-0008] Fixed instances area within core: 0.00 um^2
+[INFO DPL-0009] Utilization: 37.4%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically
+        Automatic search window extension enabled.
+        Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 192819 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |         64 |        14 |        50
+        1 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 1.
+[INFO DPL-0500] Runtime: 2.27s
+Placement Analysis
+---------------------------------
+total displacement       5155.5 u
+average displacement        0.0 u
+max displacement            5.8 u
+original HPWL         1287276.8 u
+legalized HPWL        1289596.0 u
+delta HPWL                    0 %
+
+Startpoint: EX/_1335_ (rising edge-triggered flip-flop clocked by clk')
+Endpoint: MA/M23/ms30/_82_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+ 210.00  210.00   clock clk' (rise edge)
+ 172.63  382.63   clock network delay (propagated)
+   0.00  382.63 ^ EX/_1335_/CLK (DFFRNQ_X1)
+  13.72  396.35 ^ EX/_1335_/Q (DFFRNQ_X1)
+   5.94  402.29 ^ rebuffer36089/Z (BUF_X4)
+  11.21  413.50 ^ MA/BA/Z (BUF_X8)
+  32.65  446.15 v MA/d/_21_/ZN (INV_X12)
+  51.61  497.76 ^ MA/d/_62_/ZN (NOR2_X2)
+  12.08  509.84 ^ MA/_237_/Z (AND2_X2)
+  14.99  524.83 ^ MA/M23/bS/rebuffer36162/Z (BUF_X4)
+   6.16  530.99 ^ MA/M23/bS/b12/Z (BUF_X4)
+   4.14  535.13 ^ MA/M23/bS/b24/Z (BUF_X4)
+   4.10  539.23 ^ MA/M23/bS/b38/Z (BUF_X4)
+   4.45  543.68 ^ MA/M23/bS/b416/Z (BUF_X4)
+   6.98  550.67 ^ MA/M23/_00_/Z (AND2_X1)
+   6.52  557.18 ^ MA/M23/b_jk/Z (BUF_X8)
+  25.55  582.73 v MA/M23/ms30/_50_/Z (MUX2_X1)
+   0.01  582.75 v MA/M23/ms30/_82_/D (DFFRNQ_X1)
+         582.75   data arrival time
+
+ 420.00  420.00   clock clk (rise edge)
+ 134.65  554.65   clock network delay (propagated)
+ -20.00  534.65   clock uncertainty
+   2.89  537.54   clock reconvergence pessimism
+         537.54 ^ MA/M23/ms30/_82_/CLK (DFFRNQ_X1)
+  -7.17  530.36   library setup time
+         530.36   data required time
+---------------------------------------------------------
+         530.36   data required time
+        -582.75   data arrival time
+---------------------------------------------------------
+         -52.38   slack (VIOLATED)
+
+
+Startpoint: _364_ (rising edge-triggered flip-flop clocked by clk')
+Endpoint: EX/_1270_ (rising edge-triggered flip-flop clocked by clk')
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+ 210.00  210.00   clock clk' (rise edge)
+ 154.32  364.32   clock network delay (propagated)
+   0.00  364.32 ^ _364_/CLK (DFFRNQ_X1)
+  13.64  377.96 v _364_/Q (DFFRNQ_X1)
+   5.98  383.94 v EX/_0663_/Z (MUX2_X1)
+   0.01  383.95 v EX/_1270_/D (DFFRNQ_X1)
+         383.95   data arrival time
+
+ 210.00  210.00   clock clk' (rise edge)
+ 176.62  386.62   clock network delay (propagated)
+   2.00  388.62   clock uncertainty
+  -6.45  382.17   clock reconvergence pessimism
+         382.17 ^ EX/_1270_/CLK (DFFRNQ_X1)
+   1.85  384.02   library hold time
+         384.02   data required time
+---------------------------------------------------------
+         384.02   data required time
+        -383.95   data arrival time
+---------------------------------------------------------
+          -0.07   slack (VIOLATED)
+
+
+Cell type report:                       Count       Area
+  Buffer                                28637   10902.21
+  Clock buffer                           2482    1488.52
+  Timing Repair Buffer                    447     361.56
+  Inverter                               5229     773.11
+  Sequential cell                       38230   46440.19
+  Multi-Input combinational cell       117794   55348.79
+  Total                                192819  115314.38
+Design area 115314 um^2 37% utilization.
+Design area 115314 um^2 37% utilization.
+Clock clk
+ 185.39 source latency EX/_1332_/CLK ^
+-130.12 target latency MA/M17/ms14/_71_/CLK ^
+  20.00 clock uncertainty
+  -2.89 CRPR
+--------------
+  72.39 setup skew
+
+worst slack min -0.070
+worst slack max -52.381
+tns max -479029.906

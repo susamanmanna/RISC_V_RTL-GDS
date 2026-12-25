@@ -1,0 +1,1154 @@
+[INFO GRT-0020] Min routing layer: MINT1
+[INFO GRT-0021] Max routing layer: MINT5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer M1      Track-Pitch = 0.0640  line-2-Via Pitch: 0.0640
+[INFO GRT-0088] Layer MINT1   Track-Pitch = 0.0640  line-2-Via Pitch: 0.0640
+[INFO GRT-0088] Layer MINT2   Track-Pitch = 0.0640  line-2-Via Pitch: 0.0710
+[INFO GRT-0088] Layer MINT3   Track-Pitch = 0.0640  line-2-Via Pitch: 0.0640
+[INFO GRT-0088] Layer MINT4   Track-Pitch = 0.0640  line-2-Via Pitch: 0.0640
+[INFO GRT-0088] Layer MINT5   Track-Pitch = 0.0640  line-2-Via Pitch: 0.0640
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 286718
+[INFO GRT-0019] Found 2977 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 529
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+M1         Horizontal          0             0          0.00%
+MINT1      Vertical      4019627       4019627          0.00%
+MINT2      Horizontal    5366668       5366668          0.00%
+MINT3      Vertical      5163433       5163433          0.00%
+MINT4      Horizontal    5169912       5169912          0.00%
+MINT5      Vertical      5179645       5179645          0.00%
+---------------------------------------------------------------
+
+[INFO GRT-0197] Via related to pin nodes: 1060327
+[INFO GRT-0198] Via related Steiner nodes: 35478
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 1401121
+[INFO GRT-0112] Final usage 3D: 5980035
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Congestion
+---------------------------------------------------------------------------------------
+M1                   0             0            0.00%             0 /  0 /  0
+MINT1          4019627        562844           14.00%             0 /  0 /  0
+MINT2          5366668        765306           14.26%             0 /  0 /  0
+MINT3          5163433        442381            8.57%             0 /  0 /  0
+MINT4          5169912          2330            0.05%             0 /  0 /  0
+MINT5          5179645          3811            0.07%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total         24899285       1776672            7.14%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 2239896 um
+[INFO GRT-0014] Routed nets: 192378
+[INFO GRT-0303] Global routing runtime = 00:00:14
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |    192839
+[WARNING RSZ-0104] Net EX/AU/subb/AA/adder31/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Addr/adder31/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/subb/AA/adder29/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/subb/AA/adder27/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/subb/AA/adder23/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Addr/adder29/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Addr/adder27/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Addr/adder23/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/subb/AA/adder25/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/subb/AA/adder21/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/subb/AA/adder19/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/subb/AA/adder15/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Addr/adder25/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Addr/adder21/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Addr/adder19/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Addr/adder15/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/subb/AA/adder17/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/subb/AA/adder13/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/subb/AA/adder11/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Addr/adder17/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Addr/adder13/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Addr/adder11/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/subb/AA/adder9/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/subb/AA/adder7/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/w_overhead only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Addr/adder9/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Addr/adder7/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/subb/AA/adder5/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/multi/MD/mul_adder/adder31/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Addr/adder5/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/subb/AA/adder3/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/multi/MD/mul_adder/adder29/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/multi/MD/mul_adder/adder27/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/multi/MD/mul_adder/adder23/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/div/D_D/mul_adder/adder31/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Addr/adder3/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/subb/AA/Pi[62] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/multi/MD/mul_adder/adder25/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/multi/MD/mul_adder/adder21/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/multi/MD/mul_adder/adder19/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/multi/MD/mul_adder/adder15/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/div/D_D/mul_adder/adder29/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/div/D_D/mul_adder/adder27/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/div/D_D/mul_adder/adder23/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net WB/PC_add/adder31/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net OD/add_BT/adder31/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/add_B/adder31/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Addr/Pi[62] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net IF/PC_add/adder31/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/subb/AA/adder1/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/multi/MD/mul_adder/adder17/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/multi/MD/mul_adder/adder13/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/multi/MD/mul_adder/adder11/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/div/D_D/mul_adder/adder25/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/div/D_D/mul_adder/adder21/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/div/D_D/mul_adder/adder19/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/div/D_D/mul_adder/adder15/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net WB/PC_add/adder29/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net WB/PC_add/adder27/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net WB/PC_add/adder23/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net OD/add_BT/adder29/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net OD/add_BT/adder27/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net OD/add_BT/adder23/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/add_B/adder29/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/add_B/adder27/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/add_B/adder23/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Addr/adder1/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net IF/PC_add/adder29/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net IF/PC_add/adder27/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net IF/PC_add/adder23/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/multi/MD/mul_adder/adder9/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/multi/MD/mul_adder/adder7/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/div/D_D/mul_adder/adder17/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/div/D_D/mul_adder/adder13/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/div/D_D/mul_adder/adder11/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O9[31] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O9[30] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O9[29] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O9[28] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[9] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[8] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[5] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[4] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[27] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[26] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[25] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[24] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[23] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[22] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[21] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[20] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[19] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[18] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[17] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[16] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[15] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[14] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[13] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[12] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[11] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[10] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O7[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[9] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[8] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[5] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[4] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[23] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[22] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[21] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[20] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[19] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[18] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[17] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[16] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[15] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[14] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[13] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[12] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[11] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[10] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O6[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O5[9] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O5[8] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O5[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O5[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O5[5] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O5[4] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O5[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O5[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O5[19] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O5[18] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O5[17] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O5[16] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O5[15] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O5[14] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O5[13] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O5[12] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O5[11] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O5[10] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O5[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O5[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O4[9] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O4[8] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O4[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O4[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O4[5] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O4[4] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O4[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O4[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O4[15] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O4[14] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O4[13] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O4[12] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O4[11] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O4[10] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O4[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O4[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O3[9] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O3[8] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O3[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O3[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O3[5] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O3[4] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O3[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O3[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O3[11] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O3[10] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O3[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O3[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O2[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O2[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O2[5] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O2[4] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O2[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O2[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O2[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O2[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[9] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[8] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[5] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[4] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[31] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[30] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[29] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[28] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[27] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[26] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[25] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[24] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[23] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[22] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[21] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[20] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[19] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[18] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[17] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[16] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[15] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[14] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[13] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[12] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[11] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O15[10] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[9] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[8] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[31] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[30] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[29] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[28] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[27] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[26] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[25] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[24] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[23] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[22] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[21] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[20] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[19] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[18] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[17] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[16] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[15] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[14] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[13] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[12] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[11] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O14[10] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O13[31] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O13[30] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O13[29] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O13[28] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O13[27] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O13[26] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O13[25] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O13[24] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O13[23] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O13[22] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O13[21] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O13[20] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O13[19] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O13[18] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O13[17] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O13[16] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O13[15] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O13[14] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O13[13] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O13[12] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O12[31] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O12[30] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O12[29] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O12[28] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O12[27] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O12[26] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O12[25] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O12[24] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O12[23] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O12[22] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O12[21] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O12[20] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O12[19] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O12[18] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O12[17] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O12[16] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O11[31] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O11[30] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O11[29] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O11[28] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O11[27] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O11[26] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O11[25] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O11[24] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O11[23] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O11[22] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O11[21] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O11[20] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O10[31] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O10[30] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O10[29] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O10[28] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O10[27] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O10[26] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O10[25] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O10[24] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O1[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O1[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O1[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/Bshift/bf_O1[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net WB/PC_add/adder25/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net WB/PC_add/adder21/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net WB/PC_add/adder19/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net OD/add_BT/adder25/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net OD/add_BT/adder21/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net OD/add_BT/adder19/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net OD/add_BT/adder15/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/add_B/adder25/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/add_B/adder21/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/add_B/adder19/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net WB/PC_add/adder15/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net OD/add_BT/carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net IF/PC_add/adder25/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net IF/PC_add/adder21/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net IF/PC_add/adder19/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/multi/MD/mul_adder/adder5/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/div/D_D/mul_adder/adder9/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/div/D_D/mul_adder/adder7/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net WB/PC_add/carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net WB/PC_add/adder17/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net OD/add_BT/adder17/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net OD/add_BT/adder13/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net OD/add_BT/adder11/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net IF/PC_add/adder15/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/add_B/adder17/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/add_B/adder15/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[9] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[8] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[5] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[31] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[30] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[29] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[28] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[27] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[26] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[25] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[24] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[23] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[22] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[21] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[20] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[19] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[18] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[17] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[16] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[15] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[14] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[13] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[12] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[11] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/bar_in2[10] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[9] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[8] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[5] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[31] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[30] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[29] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[28] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[27] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[26] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[25] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[24] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[23] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[22] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[21] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[20] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[19] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[18] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[17] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[16] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[15] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[14] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[13] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[12] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[11] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/art_in2[10] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[9] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[8] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[7] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[6] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[5] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[4] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[31] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[30] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[3] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[29] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[28] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[27] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[26] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[25] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[24] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[23] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[22] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[21] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[20] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[2] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[19] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[18] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[17] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[16] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[15] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[14] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[13] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[12] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[11] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[10] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[1] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/b10/y3[0] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net WB/PC_add/adder13/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net WB/PC_add/adder11/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net IF/PC_add/adder17/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/multi/MD/mul_adder/adder3/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/div/D_D/mul_adder/adder5/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net bred/bt_x3 only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net OD/add_BT/adder9/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net OD/add_BT/adder7/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net IF/PC_add/carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net IF/PC_add/adder13/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net IF/PC_add/adder11/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/add_B/carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/add_B/adder13/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/add_B/adder11/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/multi/MD/mul_adder/Pi[62] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net WB/PC_add/adder9/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net WB/PC_add/adder7/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/div/D_D/mul_adder/adder3/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net OD/add_BT/Pi[62] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net OD/add_BT/adder5/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net IF/PC_add/adder9/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net IF/PC_add/adder7/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/add_B/adder9/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/add_B/adder7/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/div/D_D/mul_adder/Pi[62] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net WB/PC_add/Pi[62] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net WB/PC_add/adder5/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/multi/MD/mul_adder/adder1/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net IF/PC_add/adder5/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/add_B/adder5/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net WB/PC_add/adder3/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net IF/PC_add/Pi[62] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/add_B/Pi[62] only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/b_ge only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/is_B only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/gt_eq only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/eq only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/gt only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/AU/div/D_D/mul_adder/adder1/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net OD/add_BT/adder3/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net IF/PC_add/adder3/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/add_B/adder3/Carry_out only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/stt only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/is_Beq only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/is_bgt only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net EX/stl0e3 only has one pin. Check if it is intended to be dangling.
+    final |     +0.0% |       0 |       0 |             0 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0504] Runtime: 12.42s
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0505] Runtime: 5.07s
+[INFO RSZ-0046] Found 7 endpoints with hold violations.
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   | Endpoint
+--------------------------------------------------------------------------------------
+        0 |       0 |       0 |            0 |    +0.0% |  -3.429 | -12.138 | EX/_1360_/D
+    final |       0 |       9 |            0 |    +0.0% |   0.088 |   0.000 | EX/_1360_/D
+--------------------------------------------------------------------------------------
+[INFO RSZ-0032] Inserted 9 hold buffers.
+[INFO RSZ-0506] Runtime: 9.37s
+[INFO DPL-0006] Core area: 308637.94 um^2
+[INFO DPL-0007] Movable instances area: 115316.59 um^2
+[INFO DPL-0008] Fixed instances area within core: 0.00 um^2
+[INFO DPL-0009] Utilization: 37.4%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically
+        Automatic search window extension enabled.
+        Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 192828 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 0.
+[INFO DPL-0500] Runtime: 1.42s
+Placement Analysis
+---------------------------------
+total displacement         11.0 u
+average displacement        0.0 u
+max displacement            2.3 u
+original HPWL         1289643.1 u
+legalized HPWL        1289645.5 u
+delta HPWL                    0 %
+
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0160] Warning: MINT1 does not have viaDef aligned with layer direction, generating new viaDef VINT1_FR.
+[WARNING DRT-0160] Warning: MINT2 does not have viaDef aligned with layer direction, generating new viaDef VINT2_FR.
+[WARNING DRT-0160] Warning: MINT3 does not have viaDef aligned with layer direction, generating new viaDef VINT3_FR.
+[WARNING DRT-0160] Warning: MINT4 does not have viaDef aligned with layer direction, generating new viaDef VINT4_FR.
+
+Units:                2000
+Number of layers:     13
+Number of macros:     76
+Number of vias:       15
+Number of viarulegen: 40
+
+[INFO DRT-0150] Reading design.
+[WARNING DRT-0120] Large net oper[0] has 293 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net oper[1] has 135 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net rAB[1] has 131 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net stO has 128 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net wrt_ins[0] has 513 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net wrt_ins[1] has 513 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net wrt_ins[2] has 513 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net wrt_ins[3] has 513 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net wrt_ins[4] has 513 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net wrt_ins[5] has 513 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net wrt_ins[6] has 513 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net wrt_ins[7] has 513 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net EX/AU/art_in[31] has 529 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net IF/IM/_0523_ has 257 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net IF/IM/_0558_ has 257 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net36251 has 130 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net36276 has 130 pins which may impact routing performance. Consider optimization.
+
+Design:                   risc_processor
+Die area:                 ( 0 0 ) ( 1152000 1152000 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     192828
+Number of terminals:      54
+Number of snets:          2
+Number of nets:           192848
+
+[INFO DRT-0167] List of default vias:
+  Layer VINT1
+    default via: VINT1_FR
+  Layer VINT2
+    default via: VINT2_FR
+  Layer VINT3
+    default via: VINT3_FR
+  Layer VINT4
+    default via: VINT4_FR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+  Complete 100000 instances.
+[INFO DRT-0164] Number of unique instances = 76.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0018]   Complete 100000 insts.
+[INFO DRT-0024]   Complete ACT.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete M1.
+[INFO DRT-0024]   Complete V1.
+[INFO DRT-0024]   Complete MINT1.
+[INFO DRT-0024]   Complete VINT1.
+[INFO DRT-0024]   Complete MINT2.
+[INFO DRT-0024]   Complete VINT2.
+[INFO DRT-0024]   Complete MINT3.
+[INFO DRT-0024]   Complete VINT3.
+[INFO DRT-0024]   Complete MINT4.
+[INFO DRT-0024]   Complete VINT4.
+[INFO DRT-0024]   Complete MINT5.
+[INFO DRT-0033] ACT shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] M1 shape region query size = 4105403.
+[INFO DRT-0033] V1 shape region query size = 743064.
+[INFO DRT-0033] MINT1 shape region query size = 327282.
+[INFO DRT-0033] VINT1 shape region query size = 101360.
+[INFO DRT-0033] MINT2 shape region query size = 40576.
+[INFO DRT-0033] VINT2 shape region query size = 101360.
+[INFO DRT-0033] MINT3 shape region query size = 21896.
+[INFO DRT-0033] VINT3 shape region query size = 56448.
+[INFO DRT-0033] MINT4 shape region query size = 2408.
+[INFO DRT-0033] VINT4 shape region query size = 61152.
+[INFO DRT-0033] MINT5 shape region query size = 840.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0078]   Complete 394 pins.
+[INFO DRT-0081]   Complete 76 unique inst patterns.
+[INFO DRT-0082]   Complete 10000 groups.
+[INFO DRT-0082]   Complete 20000 groups.
+[INFO DRT-0082]   Complete 30000 groups.
+[INFO DRT-0082]   Complete 40000 groups.
+[INFO DRT-0082]   Complete 50000 groups.
+[INFO DRT-0082]   Complete 60000 groups.
+[INFO DRT-0082]   Complete 70000 groups.
+[INFO DRT-0082]   Complete 80000 groups.
+[INFO DRT-0082]   Complete 90000 groups.
+[INFO DRT-0082]   Complete 100000 groups.
+[INFO DRT-0084]   Complete 192828 groups.
+#scanned instances     = 192828
+#unique  instances     = 76
+#stdCellGenAp          = 1699
+#stdCellValidPlanarAp  = 30
+#stdCellValidViaAp     = 1635
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 582208
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:00:03, elapsed time = 00:00:03, memory = 3302.29 (MB), peak = 3410.10 (MB)
+[INFO DRT-0156] guideIn read 100000 guides.
+[INFO DRT-0156] guideIn read 200000 guides.
+[INFO DRT-0156] guideIn read 300000 guides.
+[INFO DRT-0156] guideIn read 400000 guides.
+[INFO DRT-0156] guideIn read 500000 guides.
+[INFO DRT-0156] guideIn read 600000 guides.
+[INFO DRT-0156] guideIn read 700000 guides.
+[INFO DRT-0156] guideIn read 800000 guides.
+[INFO DRT-0156] guideIn read 900000 guides.
+[INFO DRT-0156] guideIn read 1000000 guides.
+
+[INFO DRT-0157] Number of guides:     1572294
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X 0 DO 600 STEP 1920 ;
+[INFO DRT-0177] GCELLGRID Y 0 DO 600 STEP 1920 ;
+[INFO DRT-0026]   Complete 100000 origin guides.
+[INFO DRT-0026]   Complete 200000 origin guides.
+[INFO DRT-0026]   Complete 300000 origin guides.
+[INFO DRT-0026]   Complete 400000 origin guides.
+[INFO DRT-0026]   Complete 500000 origin guides.
+[INFO DRT-0026]   Complete 600000 origin guides.
+[INFO DRT-0026]   Complete 700000 origin guides.
+[INFO DRT-0026]   Complete 800000 origin guides.
+[INFO DRT-0026]   Complete 900000 origin guides.
+[INFO DRT-0027]   Complete 1000000 origin guides.
+[INFO DRT-0028]   Complete ACT.
+[INFO DRT-0028]   Complete Fr_VIA.
+[INFO DRT-0028]   Complete M1.
+[INFO DRT-0028]   Complete V1.
+[INFO DRT-0028]   Complete MINT1.
+[INFO DRT-0028]   Complete VINT1.
+[INFO DRT-0028]   Complete MINT2.
+[INFO DRT-0028]   Complete VINT2.
+[INFO DRT-0028]   Complete MINT3.
+[INFO DRT-0028]   Complete VINT3.
+[INFO DRT-0028]   Complete MINT4.
+[INFO DRT-0028]   Complete VINT4.
+[INFO DRT-0028]   Complete MINT5.
+  complete 100000 nets.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0029]   Complete 100000 nets (guide).
+[INFO DRT-0035]   Complete ACT (guide).
+[INFO DRT-0035]   Complete Fr_VIA (guide).
+[INFO DRT-0035]   Complete M1 (guide).
+[INFO DRT-0035]   Complete V1 (guide).
+[INFO DRT-0035]   Complete MINT1 (guide).
+[INFO DRT-0035]   Complete VINT1 (guide).
+[INFO DRT-0035]   Complete MINT2 (guide).
+[INFO DRT-0035]   Complete VINT2 (guide).
+[INFO DRT-0035]   Complete MINT3 (guide).
+[INFO DRT-0035]   Complete VINT3 (guide).
+[INFO DRT-0035]   Complete MINT4 (guide).
+[INFO DRT-0035]   Complete VINT4 (guide).
+[INFO DRT-0035]   Complete MINT5 (guide).
+[INFO DRT-0036] ACT guide region query size = 0.
+[INFO DRT-0036] FR_VIA guide region query size = 0.
+[INFO DRT-0036] M1 guide region query size = 446808.
+[INFO DRT-0036] V1 guide region query size = 0.
+[INFO DRT-0036] MINT1 guide region query size = 495447.
+[INFO DRT-0036] VINT1 guide region query size = 0.
+[INFO DRT-0036] MINT2 guide region query size = 269196.
+[INFO DRT-0036] VINT2 guide region query size = 0.
+[INFO DRT-0036] MINT3 guide region query size = 52749.
+[INFO DRT-0036] VINT3 guide region query size = 0.
+[INFO DRT-0036] MINT4 guide region query size = 183.
+[INFO DRT-0036] VINT4 guide region query size = 0.
+[INFO DRT-0036] MINT5 guide region query size = 75.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:00:07, elapsed time = 00:00:07, memory = 3866.85 (MB), peak = 3866.64 (MB)
+[INFO DRT-0245] skipped writing guide updates to database.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 548271 vertical wires in 12 frboxes and 716187 horizontal wires in 12 frboxes.
+[INFO DRT-0186] Done with 177003 vertical wires in 12 frboxes and 69213 horizontal wires in 12 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 00:01:27, elapsed time = 00:01:27, memory = 4358.29 (MB), peak = 4453.51 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 4359.04 (MB), peak = 4453.51 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 10% with 0 violations.
+    elapsed time = 00:01:39, memory = 4341.14 (MB).
+    Completing 20% with 10094 violations.
+    elapsed time = 00:03:27, memory = 4326.47 (MB).
+    Completing 30% with 17629 violations.
+    elapsed time = 00:04:39, memory = 4330.62 (MB).
+    Completing 40% with 26650 violations.
+    elapsed time = 00:06:26, memory = 4364.50 (MB).
+    Completing 50% with 26650 violations.
+    elapsed time = 00:07:57, memory = 4364.56 (MB).
+    Completing 60% with 33977 violations.
+    elapsed time = 00:09:33, memory = 4364.70 (MB).
+    Completing 70% with 44400 violations.
+    elapsed time = 00:11:28, memory = 4427.15 (MB).
+    Completing 80% with 51989 violations.
+    elapsed time = 00:12:46, memory = 4431.59 (MB).
+    Completing 90% with 61585 violations.
+    elapsed time = 00:14:43, memory = 4454.35 (MB).
+    Completing 100% with 69054 violations.
+    elapsed time = 00:16:31, memory = 4412.42 (MB).
+[INFO DRT-0199]   Number of violations = 89552.
+Viol/Layer          M1     V1  MINT1  VINT1  MINT2  VINT2  MINT3  VINT3  MINT4  MINT5
+Cut Spacing          0      0      0      0      0      2      0      0      0      0
+Metal Spacing        0      0  17756      0  13750      0     92      0     32      0
+Recheck            117      0   8591      0   6356      0   5406      0     27      1
+Short                0     49  28976     39   7724     30    597      7      0      0
+[INFO DRT-0267] cpu time = 00:16:32, elapsed time = 00:16:43, memory = 4456.76 (MB), peak = 4491.83 (MB)
+Total wire length = 1724888 um.
+Total wire length on LAYER M1 = 0 um.
+Total wire length on LAYER MINT1 = 548590 um.
+Total wire length on LAYER MINT2 = 745774 um.
+Total wire length on LAYER MINT3 = 424065 um.
+Total wire length on LAYER MINT4 = 2793 um.
+Total wire length on LAYER MINT5 = 3662 um.
+Total number of vias = 1177511.
+Up-via summary (total 1177511):
+
+-----------------
+   ACT          0
+    M1     488433
+ MINT1     543852
+ MINT2     144025
+ MINT3       1029
+ MINT4        172
+-----------------
+      1177511
+
+
+[INFO DRT-0195] Start 1st optimization iteration.
+    Completing 10% with 89552 violations.
+    elapsed time = 00:01:29, memory = 4450.26 (MB).
+    Completing 20% with 80461 violations.
+    elapsed time = 00:03:26, memory = 4444.05 (MB).
+    Completing 30% with 72961 violations.
+    elapsed time = 00:04:43, memory = 4439.58 (MB).
+    Completing 40% with 63800 violations.
+    elapsed time = 00:06:37, memory = 4363.02 (MB).
+    Completing 50% with 63800 violations.
+    elapsed time = 00:08:13, memory = 4363.07 (MB).
+    Completing 60% with 56025 violations.
+    elapsed time = 00:09:41, memory = 4363.32 (MB).
+    Completing 70% with 46323 violations.
+    elapsed time = 00:11:28, memory = 4402.04 (MB).
+    Completing 80% with 38903 violations.
+    elapsed time = 00:12:42, memory = 4402.10 (MB).
+    Completing 90% with 29003 violations.
+    elapsed time = 00:14:34, memory = 4404.24 (MB).
+    Completing 100% with 21344 violations.
+    elapsed time = 00:16:02, memory = 4404.25 (MB).
+[INFO DRT-0199]   Number of violations = 21344.
+Viol/Layer       MINT1  MINT2  MINT3
+Metal Spacing     6402   1625     40
+NS Metal             2      0      0
+Short            11706   1446    123
+[INFO DRT-0267] cpu time = 00:16:01, elapsed time = 00:16:09, memory = 4380.58 (MB), peak = 4517.84 (MB)
+Total wire length = 1715954 um.
+Total wire length on LAYER M1 = 0 um.
+Total wire length on LAYER MINT1 = 540866 um.
+Total wire length on LAYER MINT2 = 739987 um.
+Total wire length on LAYER MINT3 = 428344 um.
+Total wire length on LAYER MINT4 = 3049 um.
+Total wire length on LAYER MINT5 = 3705 um.
+Total number of vias = 1186485.
+Up-via summary (total 1186485):
+
+-----------------
+   ACT          0
+    M1     489860
+ MINT1     539059
+ MINT2     155665
+ MINT3       1713
+ MINT4        188
+-----------------
+      1186485
+
+
+[INFO DRT-0195] Start 2nd optimization iteration.
+    Completing 10% with 21344 violations.
+    elapsed time = 00:01:15, memory = 4379.65 (MB).
+    Completing 20% with 20876 violations.
+    elapsed time = 00:02:52, memory = 4379.65 (MB).
+    Completing 30% with 20620 violations.
+    elapsed time = 00:03:56, memory = 4379.65 (MB).
+    Completing 40% with 20211 violations.
+    elapsed time = 00:05:40, memory = 4379.65 (MB).
+    Completing 50% with 20211 violations.
+    elapsed time = 00:07:09, memory = 4379.65 (MB).
+    Completing 60% with 19908 violations.
+    elapsed time = 00:08:21, memory = 4379.66 (MB).
+    Completing 70% with 19275 violations.
+    elapsed time = 00:09:58, memory = 4379.66 (MB).
+    Completing 80% with 18652 violations.
+    elapsed time = 00:11:05, memory = 4379.66 (MB).
+
+
+    Completing 90% with 17944 violations.
+    elapsed time = 00:12:47, memory = 4379.66 (MB).
+    Completing 100% with 17480 violations.
+    elapsed time = 00:14:12, memory = 4379.66 (MB).
+[INFO DRT-0199]   Number of violations = 17480.
+Viol/Layer       MINT1  MINT2  MINT3  MINT5
+Metal Spacing     5199   1365     50      1
+NS Metal             2      0      0      0
+Short             9609   1134    120      0
+[INFO DRT-0267] cpu time = 00:14:19, elapsed time = 00:14:19, memory = 4379.66 (MB), peak = 4517.84 (MB)
+Total wire length = 1713812 um.
+Total wire length on LAYER M1 = 0 um.
+Total wire length on LAYER MINT1 = 539351 um.
+Total wire length on LAYER MINT2 = 738895 um.
+Total wire length on LAYER MINT3 = 428775 um.
+Total wire length on LAYER MINT4 = 3011 um.
+Total wire length on LAYER MINT5 = 3779 um.
+Total number of vias = 1185150.
+Up-via summary (total 1185150):
+
+-----------------
+   ACT          0
+    M1     490023
+ MINT1     537465
+ MINT2     155735
+ MINT3       1700
+ MINT4        227
+-----------------
+      1185150
+
+
+[INFO DRT-0195] Start 3rd optimization iteration.
+    Completing 10% with 17480 violations.
+    elapsed time = 00:00:32, memory = 4379.66 (MB).
+
+
+    Completing 20% with 14943 violations.
+    elapsed time = 00:01:13, memory = 4379.71 (MB).
+    Completing 30% with 13080 violations.
+    elapsed time = 00:01:38, memory = 4379.71 (MB).
+    Completing 40% with 10728 violations.
+    elapsed time = 00:02:13, memory = 4379.71 (MB).
+    Completing 50% with 10728 violations.
+    elapsed time = 00:02:45, memory = 4379.71 (MB).
+    Completing 60% with 8883 violations.
+    elapsed time = 00:03:26, memory = 4379.71 (MB).
+    Completing 70% with 6292 violations.
+    elapsed time = 00:04:06, memory = 4379.71 (MB).
+    Completing 80% with 4370 violations.
+    elapsed time = 00:04:32, memory = 4379.71 (MB).
+    Completing 90% with 2095 violations.
+    elapsed time = 00:05:09, memory = 4379.71 (MB).
+    Completing 100% with 291 violations.
+    elapsed time = 00:05:36, memory = 4379.71 (MB).
+[INFO DRT-0199]   Number of violations = 291.
+Viol/Layer       MINT1  MINT2  MINT3
+Metal Spacing      166     52      1
+Short               57     15      0
+[INFO DRT-0267] cpu time = 00:05:40, elapsed time = 00:05:40, memory = 4379.73 (MB), peak = 4517.84 (MB)
+Total wire length = 1712346 um.
+Total wire length on LAYER M1 = 0 um.
+Total wire length on LAYER MINT1 = 512314 um.
+Total wire length on LAYER MINT2 = 735316 um.
+Total wire length on LAYER MINT3 = 452836 um.
+Total wire length on LAYER MINT4 = 8008 um.
+Total wire length on LAYER MINT5 = 3870 um.
+Total number of vias = 1223580.
+Up-via summary (total 1223580):
+
+-----------------
+   ACT          0
+    M1     489960
+ MINT1     549182
+ MINT2     180226
+ MINT3       3940
+ MINT4        272
+-----------------
+      1223580
+
+
+[INFO DRT-0195] Start 4th optimization iteration.
+    Completing 10% with 291 violations.
+    elapsed time = 00:00:01, memory = 4379.73 (MB).
+    Completing 20% with 243 violations.
+    elapsed time = 00:00:03, memory = 4379.73 (MB).
+    Completing 30% with 231 violations.
+    elapsed time = 00:00:04, memory = 4379.73 (MB).
+    Completing 40% with 196 violations.
+    elapsed time = 00:00:07, memory = 4379.73 (MB).
+    Completing 50% with 196 violations.
+    elapsed time = 00:00:09, memory = 4379.73 (MB).
+    Completing 60% with 163 violations.
+    elapsed time = 00:00:11, memory = 4379.73 (MB).
+    Completing 70% with 117 violations.
+    elapsed time = 00:00:13, memory = 4379.73 (MB).
+    Completing 80% with 92 violations.
+    elapsed time = 00:00:15, memory = 4379.73 (MB).
+    Completing 90% with 38 violations.
+    elapsed time = 00:00:17, memory = 4379.73 (MB).
+    Completing 100% with 9 violations.
+    elapsed time = 00:00:19, memory = 4379.73 (MB).
+[INFO DRT-0199]   Number of violations = 9.
+Viol/Layer       MINT1  MINT2
+Metal Spacing        7      1
+Short                1      0
+[INFO DRT-0267] cpu time = 00:00:20, elapsed time = 00:00:20, memory = 4379.73 (MB), peak = 4517.84 (MB)
+Total wire length = 1712318 um.
+Total wire length on LAYER M1 = 0 um.
+Total wire length on LAYER MINT1 = 511991 um.
+Total wire length on LAYER MINT2 = 735226 um.
+Total wire length on LAYER MINT3 = 453118 um.
+Total wire length on LAYER MINT4 = 8111 um.
+Total wire length on LAYER MINT5 = 3870 um.
+Total number of vias = 1223966.
+Up-via summary (total 1223966):
+
+-----------------
+   ACT          0
+    M1     489960
+ MINT1     549254
+ MINT2     180504
+ MINT3       3976
+ MINT4        272
+-----------------
+      1223966
+
+
+[INFO DRT-0195] Start 5th guides tiles iteration.
+    Completing 10% with 9 violations.
+    elapsed time = 00:00:00, memory = 4380.04 (MB).
+    Completing 20% with 9 violations.
+    elapsed time = 00:00:00, memory = 4380.04 (MB).
+    Completing 30% with 9 violations.
+    elapsed time = 00:00:00, memory = 4380.04 (MB).
+    Completing 40% with 9 violations.
+    elapsed time = 00:00:00, memory = 4380.04 (MB).
+    Completing 50% with 9 violations.
+    elapsed time = 00:00:01, memory = 4384.54 (MB).
+    Completing 60% with 9 violations.
+    elapsed time = 00:00:01, memory = 4384.54 (MB).
+    Completing 70% with 0 violations.
+    elapsed time = 00:00:01, memory = 4384.54 (MB).
+    Completing 80% with 0 violations.
+    elapsed time = 00:00:01, memory = 4384.54 (MB).
+    Completing 90% with 0 violations.
+    elapsed time = 00:00:01, memory = 4384.54 (MB).
+    Completing 100% with 0 violations.
+    elapsed time = 00:00:01, memory = 4384.60 (MB).
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 4384.60 (MB), peak = 4517.84 (MB)
+Total wire length = 1712312 um.
+Total wire length on LAYER M1 = 0 um.
+Total wire length on LAYER MINT1 = 511988 um.
+Total wire length on LAYER MINT2 = 735129 um.
+Total wire length on LAYER MINT3 = 453116 um.
+Total wire length on LAYER MINT4 = 8207 um.
+Total wire length on LAYER MINT5 = 3870 um.
+Total number of vias = 1223943.
+Up-via summary (total 1223943):
+
+-----------------
+   ACT          0
+    M1     489960
+ MINT1     549251
+ MINT2     180483
+ MINT3       3977
+ MINT4        272
+-----------------
+      1223943
+
+
+[INFO DRT-0198] Complete detail routing.
+Total wire length = 1712312 um.
+Total wire length on LAYER M1 = 0 um.
+Total wire length on LAYER MINT1 = 511988 um.
+Total wire length on LAYER MINT2 = 735129 um.
+Total wire length on LAYER MINT3 = 453116 um.
+Total wire length on LAYER MINT4 = 8207 um.
+Total wire length on LAYER MINT5 = 3870 um.
+Total number of vias = 1223943.
+Up-via summary (total 1223943):
+
+-----------------
+   ACT          0
+    M1     489960
+ MINT1     549251
+ MINT2     180483
+ MINT3       3977
+ MINT4        272
+-----------------
+      1223943
+
+
+[INFO DRT-0267] cpu time = 00:52:56, elapsed time = 00:53:16, memory = 4385.57 (MB), peak = 4517.84 (MB)
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0501] Runtime: 3303.02s
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+Startpoint: EX/AU/multi/MC/_177_
+            (rising edge-triggered flip-flop clocked by clk)
+Endpoint: EX/AU/multi/MD/reg_MSB/_234_
+          (rising edge-triggered flip-flop clocked by clk')
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+  77.91   77.91   clock network delay (propagated)
+   0.00   77.91 ^ EX/AU/multi/MC/_177_/CLK (DFFRNQ_X1)
+  14.46   92.37 ^ EX/AU/multi/MC/_177_/Q (DFFRNQ_X1)
+  10.94  103.31 ^ EX/AU/multi/MC/bml/Z (BUF_X8)
+  11.83  115.15 v EX/AU/multi/MD/M/_00_/Z (MUX2_X1)
+   4.37  119.51 ^ EX/AU/multi/MD/mul_adder/A0/_4_/ZN (OAI21_X1)
+   2.89  122.41 v EX/AU/multi/MD/mul_adder/A0/_5_/ZN (NAND2_X1)
+   3.68  126.09 ^ EX/AU/multi/MD/mul_adder/gp0/_1_/ZN (AOI21_X1)
+   4.66  130.75 v EX/AU/multi/MD/mul_adder/gp0/_2_/ZN (INV_X1)
+   4.34  135.09 ^ EX/AU/multi/MD/mul_adder/gp16/_1_/ZN (AOI21_X1)
+   5.34  140.42 v EX/AU/multi/MD/mul_adder/gp16/_2_/ZN (INV_X1)
+   4.59  145.02 ^ EX/AU/multi/MD/mul_adder/gp24/_1_/ZN (AOI21_X1)
+   5.93  150.95 v EX/AU/multi/MD/mul_adder/gp24/_2_/ZN (INV_X1)
+   4.78  155.73 ^ EX/AU/multi/MD/mul_adder/gp28/_1_/ZN (AOI21_X1)
+   6.52  162.25 v EX/AU/multi/MD/mul_adder/gp28/_2_/ZN (INV_X1)
+   4.97  167.22 ^ EX/AU/multi/MD/mul_adder/A01/_1_/ZN (AOI21_X1)
+   5.50  172.73 v EX/AU/multi/MD/mul_adder/A01/_2_/ZN (INV_X1)
+   4.62  177.35 ^ EX/AU/multi/MD/mul_adder/A06/_1_/ZN (AOI21_X1)
+   4.86  182.20 v EX/AU/multi/MD/mul_adder/A06/_2_/ZN (INV_X1)
+   4.38  186.58 ^ EX/AU/multi/MD/mul_adder/A11/_1_/ZN (AOI21_X1)
+   4.26  190.84 v EX/AU/multi/MD/mul_adder/A11/_2_/ZN (INV_X1)
+   3.68  194.52 ^ EX/AU/multi/MD/mul_adder/adder30/_4_/ZN (OAI21_X1)
+   5.94  200.46 v EX/AU/multi/MD/mul_adder/adder30/_5_/ZN (NAND2_X1)
+   7.28  207.75 v EX/AU/multi/MD/mul_adder/adder31/_6_/ZN (XNOR2_X1)
+   7.38  215.13 ^ EX/AU/multi/MD/mul_adder/adder31/_7_/ZN (XNOR2_X1)
+   2.88  218.01 v EX/AU/multi/MD/reg_MSB/_200_/ZN (AOI22_X1)
+   5.62  223.63 ^ EX/AU/multi/MD/reg_MSB/_201_/ZN (AOI21_X1)
+   0.00  223.63 ^ EX/AU/multi/MD/reg_MSB/_234_/D (DFFRNQ_X1)
+         223.63   data arrival time
+
+ 210.00  210.00   clock clk' (rise edge)
+  42.84  252.84   clock network delay (propagated)
+ -20.00  232.84   clock uncertainty
+   1.36  234.20   clock reconvergence pessimism
+         234.20 ^ EX/AU/multi/MD/reg_MSB/_234_/CLK (DFFRNQ_X1)
+  -8.16  226.04   library setup time
+         226.04   data required time
+---------------------------------------------------------
+         226.04   data required time
+        -223.63   data arrival time
+---------------------------------------------------------
+           2.42   slack (MET)
+
+
+Startpoint: EX/AU/div/D_D/reg_N/_226_
+            (rising edge-triggered flip-flop clocked by clk')
+Endpoint: EX/_1360_ (rising edge-triggered flip-flop clocked by clk')
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+ 210.00  210.00   clock clk' (rise edge)
+  42.90  252.90   clock network delay (propagated)
+   0.00  252.90 ^ EX/AU/div/D_D/reg_N/_226_/CLK (DFFRNQ_X1)
+  11.40  264.31 v EX/AU/div/D_D/reg_N/_226_/Q (DFFRNQ_X1)
+   5.10  269.41 v EX/AU/mux16_1/l3/_30_/Z (MUX2_X1)
+   4.86  274.27 v EX/AU/mux16_1/l6/_30_/Z (MUX2_X1)
+   5.12  279.38 v EX/AU/mux16_1/l7/_30_/Z (MUX2_X1)
+   3.37  282.75 v EX/AU/mux16_1/l/hold36403/Z (BUF_X2)
+   4.77  287.53 v EX/AU/mux16_1/l/_30_/Z (MUX2_X1)
+   4.79  292.32 v EX/_0844_/Z (MUX2_X1)
+   0.00  292.32 v EX/_1360_/D (DFFRNQ_X1)
+         292.32   data arrival time
+
+ 210.00  210.00   clock clk' (rise edge)
+  79.96  289.96   clock network delay (propagated)
+   2.00  291.96   clock uncertainty
+  -1.36  290.60   clock reconvergence pessimism
+         290.60 ^ EX/_1360_/CLK (DFFRNQ_X1)
+   1.63  292.23   library hold time
+         292.23   data required time
+---------------------------------------------------------
+         292.23   data required time
+        -292.32   data arrival time
+---------------------------------------------------------
+           0.09   slack (MET)
+
+
+Design area 115317 um^2 37% utilization.
+Design area 115317 um^2 37% utilization.
+Clock clk
+  79.49 source latency EX/_mor/CLK ^
+ -29.80 target latency MA/M17/ms10/_68_/CLK ^
+  20.00 clock uncertainty
+  -1.36 CRPR
+--------------
+  68.34 setup skew
+
+worst slack min 0.088
+worst slack max 2.416

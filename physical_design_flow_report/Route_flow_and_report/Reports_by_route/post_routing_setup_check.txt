@@ -1,0 +1,54 @@
+Startpoint: EX/AU/multi/MC/_177_
+            (rising edge-triggered flip-flop clocked by clk)
+Endpoint: EX/AU/multi/MD/reg_MSB/_234_
+          (rising edge-triggered flip-flop clocked by clk')
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+  77.91   77.91   clock network delay (propagated)
+   0.00   77.91 ^ EX/AU/multi/MC/_177_/CLK (DFFRNQ_X1)
+  14.46   92.37 ^ EX/AU/multi/MC/_177_/Q (DFFRNQ_X1)
+  10.94  103.31 ^ EX/AU/multi/MC/bml/Z (BUF_X8)
+  11.83  115.15 v EX/AU/multi/MD/M/_00_/Z (MUX2_X1)
+   4.37  119.51 ^ EX/AU/multi/MD/mul_adder/A0/_4_/ZN (OAI21_X1)
+   2.89  122.41 v EX/AU/multi/MD/mul_adder/A0/_5_/ZN (NAND2_X1)
+   3.68  126.09 ^ EX/AU/multi/MD/mul_adder/gp0/_1_/ZN (AOI21_X1)
+   4.66  130.75 v EX/AU/multi/MD/mul_adder/gp0/_2_/ZN (INV_X1)
+   4.34  135.09 ^ EX/AU/multi/MD/mul_adder/gp16/_1_/ZN (AOI21_X1)
+   5.34  140.42 v EX/AU/multi/MD/mul_adder/gp16/_2_/ZN (INV_X1)
+   4.59  145.02 ^ EX/AU/multi/MD/mul_adder/gp24/_1_/ZN (AOI21_X1)
+   5.93  150.95 v EX/AU/multi/MD/mul_adder/gp24/_2_/ZN (INV_X1)
+   4.78  155.73 ^ EX/AU/multi/MD/mul_adder/gp28/_1_/ZN (AOI21_X1)
+   6.52  162.25 v EX/AU/multi/MD/mul_adder/gp28/_2_/ZN (INV_X1)
+   4.97  167.22 ^ EX/AU/multi/MD/mul_adder/A01/_1_/ZN (AOI21_X1)
+   5.50  172.73 v EX/AU/multi/MD/mul_adder/A01/_2_/ZN (INV_X1)
+   4.62  177.35 ^ EX/AU/multi/MD/mul_adder/A06/_1_/ZN (AOI21_X1)
+   4.86  182.20 v EX/AU/multi/MD/mul_adder/A06/_2_/ZN (INV_X1)
+   4.38  186.58 ^ EX/AU/multi/MD/mul_adder/A11/_1_/ZN (AOI21_X1)
+   4.26  190.84 v EX/AU/multi/MD/mul_adder/A11/_2_/ZN (INV_X1)
+   3.68  194.52 ^ EX/AU/multi/MD/mul_adder/adder30/_4_/ZN (OAI21_X1)
+   5.94  200.46 v EX/AU/multi/MD/mul_adder/adder30/_5_/ZN (NAND2_X1)
+   7.28  207.75 v EX/AU/multi/MD/mul_adder/adder31/_6_/ZN (XNOR2_X1)
+   7.38  215.13 ^ EX/AU/multi/MD/mul_adder/adder31/_7_/ZN (XNOR2_X1)
+   2.88  218.01 v EX/AU/multi/MD/reg_MSB/_200_/ZN (AOI22_X1)
+   5.62  223.63 ^ EX/AU/multi/MD/reg_MSB/_201_/ZN (AOI21_X1)
+   0.00  223.63 ^ EX/AU/multi/MD/reg_MSB/_234_/D (DFFRNQ_X1)
+         223.63   data arrival time
+
+ 210.00  210.00   clock clk' (rise edge)
+  42.84  252.84   clock network delay (propagated)
+ -20.00  232.84   clock uncertainty
+   1.36  234.20   clock reconvergence pessimism
+         234.20 ^ EX/AU/multi/MD/reg_MSB/_234_/CLK (DFFRNQ_X1)
+  -8.16  226.04   library setup time
+         226.04   data required time
+---------------------------------------------------------
+         226.04   data required time
+        -223.63   data arrival time
+---------------------------------------------------------
+           2.42   slack (MET)
+
+

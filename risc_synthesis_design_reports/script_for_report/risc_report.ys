@@ -1,0 +1,13 @@
+read_verilog risc_synthesis_opt.v
+read_liberty -lib NanGate_15nm_OCL_typical_conditional_ecsm.lib
+hierarchy
+tee -o hierarchy_check.txt hierarchy -check -top risc_processor
+tee -o check.txt check
+tee -o risc_design_info.txt stat
+tee -o risc_design_statistics.txt stat -width
+
+tee -o risc_design_area_report.txt stat -liberty NanGate_15nm_OCL_typical_conditional_ecsm.lib
+tee -o list_module.txt ls
+write_json risc_design_view.json
+show -format svg -prefix risc_design_schematic_diagram risc_processor
+

@@ -1,0 +1,41 @@
+Startpoint: EX/_1335_ (rising edge-triggered flip-flop clocked by clk')
+Endpoint: MA/M23/ms30/_82_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+ 210.00  210.00   clock clk' (rise edge)
+ 172.63  382.63   clock network delay (propagated)
+   0.00  382.63 ^ EX/_1335_/CLK (DFFRNQ_X1)
+  13.72  396.35 ^ EX/_1335_/Q (DFFRNQ_X1)
+   5.94  402.29 ^ rebuffer36089/Z (BUF_X4)
+  11.21  413.50 ^ MA/BA/Z (BUF_X8)
+  32.65  446.15 v MA/d/_21_/ZN (INV_X12)
+  51.61  497.76 ^ MA/d/_62_/ZN (NOR2_X2)
+  12.08  509.84 ^ MA/_237_/Z (AND2_X2)
+  14.99  524.83 ^ MA/M23/bS/rebuffer36162/Z (BUF_X4)
+   6.16  530.99 ^ MA/M23/bS/b12/Z (BUF_X4)
+   4.14  535.13 ^ MA/M23/bS/b24/Z (BUF_X4)
+   4.10  539.23 ^ MA/M23/bS/b38/Z (BUF_X4)
+   4.45  543.68 ^ MA/M23/bS/b416/Z (BUF_X4)
+   6.98  550.67 ^ MA/M23/_00_/Z (AND2_X1)
+   6.52  557.18 ^ MA/M23/b_jk/Z (BUF_X8)
+  25.55  582.73 v MA/M23/ms30/_50_/Z (MUX2_X1)
+   0.01  582.75 v MA/M23/ms30/_82_/D (DFFRNQ_X1)
+         582.75   data arrival time
+
+ 420.00  420.00   clock clk (rise edge)
+ 134.65  554.65   clock network delay (propagated)
+ -20.00  534.65   clock uncertainty
+   2.89  537.54   clock reconvergence pessimism
+         537.54 ^ MA/M23/ms30/_82_/CLK (DFFRNQ_X1)
+  -7.17  530.36   library setup time
+         530.36   data required time
+---------------------------------------------------------
+         530.36   data required time
+        -582.75   data arrival time
+---------------------------------------------------------
+         -52.38   slack (VIOLATED)
+
+

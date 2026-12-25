@@ -1,0 +1,1470 @@
+10. Printing statistics.
+
+=== zero_check ===
+
+   Number of wires:                 12
+   Number of wire bits:             43
+   Number of public wires:          12
+   Number of public wire bits:      43
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 11
+     NAND2_X1                        1
+     NAND4_X1                        8
+     NOR4_X1                         2
+
+=== xor32 ===
+
+   Number of wires:                  3
+   Number of wire bits:             96
+   Number of public wires:           3
+   Number of public wire bits:      96
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 32
+     xor1                           32
+
+=== xor1 ===
+
+   Number of wires:                  3
+   Number of wire bits:              3
+   Number of public wires:           3
+   Number of public wire bits:       3
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     XOR2_X1                         1
+
+=== subtractor ===
+
+   Number of wires:                  9
+   Number of wire bits:            166
+   Number of public wires:           9
+   Number of public wire bits:     166
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 68
+     CarryLookAhead_adder            1
+     NAND2_X1                        1
+     TIEH                            1
+     inverter_s                     64
+     zero_check                      1
+
+=== st_out ===
+
+   Number of wires:                  7
+   Number of wire bits:              7
+   Number of public wires:           7
+   Number of public wire bits:       7
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  6
+     BUF_X4                          6
+
+=== risc_processor ===
+
+   Number of wires:                212
+   Number of wire bits:           1007
+   Number of public wires:         212
+   Number of public wire bits:    1007
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                279
+     AND2_X1                         1
+     BUF_X8                          8
+     DFFRNQ_X1                      64
+     INV_X1                         65
+     MUX2_X1                       128
+     NAND3_X1                        2
+     TIEH                            1
+     TIEL                            1
+     branch_prediction               1
+     ex_branch_units                 1
+     instruction_fetch               1
+     memory_access                   1
+     operand_decode                  1
+     reg_WB                          1
+     reg_com                         2
+     register_pro                    1
+
+=== register_pro ===
+
+   Number of wires:               2022
+   Number of wire bits:           2654
+   Number of public wires:        2022
+   Number of public wire bits:    2654
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               2571
+     AND2_X1                         5
+     AND3_X1                         2
+     AOI21_X1                       32
+     BUF_X8                         14
+     DFFRNQ_X1                     512
+     MUX2_X1                       960
+     NAND2_X1                      518
+     NAND3_X1                        9
+     NAND4_X1                        4
+     NOR2_X1                        32
+     OAI21_X1                      482
+     TIEH                            1
+
+=== register_op_mul ===
+
+   Number of wires:                114
+   Number of wire bits:            208
+   Number of public wires:         114
+   Number of public wire bits:     208
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                137
+     AND2_X1                         1
+     AOI21_X1                       32
+     AOI22_X1                       32
+     DFFRNQ_X1                      33
+     INV_X1                          2
+     NAND2_X1                        1
+     NAND3_X1                       32
+     NOR2_X1                         1
+     OAI21_X1                        2
+     TIEH                            1
+
+=== register_op_MSB_mul ===
+
+   Number of wires:                109
+   Number of wire bits:            173
+   Number of public wires:         109
+   Number of public wire bits:     173
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                135
+     AOI21_X1                       33
+     AOI22_X1                       32
+     DFFRNQ_X1                      33
+     INV_X1                          1
+     NAND2_X1                        2
+     NAND3_X1                       32
+     NOR2_X1                         1
+     TIEH                            1
+
+=== register_op_MSB ===
+
+   Number of wires:                111
+   Number of wire bits:            175
+   Number of public wires:         111
+   Number of public wire bits:     175
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                136
+     AOI21_X1                       32
+     AOI22_X1                       33
+     DFFRNQ_X1                      33
+     INV_X1                          2
+     MUX2_X1                         1
+     NAND3_X1                       32
+     NOR2_X1                         2
+     TIEH                            1
+
+=== register_op ===
+
+   Number of wires:                108
+   Number of wire bits:            170
+   Number of public wires:         108
+   Number of public wire bits:     170
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                131
+     AOI21_X1                       31
+     AOI22_X1                       32
+     DFFRNQ_X1                      32
+     INV_X1                          1
+     MUX2_X1                         1
+     NAND3_X1                       31
+     NOR2_X1                         2
+     TIEH                            1
+
+=== register_mul ===
+
+   Number of wires:                 71
+   Number of wire bits:            133
+   Number of public wires:          71
+   Number of public wire bits:     133
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 98
+     AND2_X1                        32
+     DFFRNQ_X1                      32
+     INV_X1                          1
+     MUX2_X1                        32
+     TIEH                            1
+
+=== register ===
+
+   Number of wires:                 71
+   Number of wire bits:            133
+   Number of public wires:          71
+   Number of public wire bits:     133
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 98
+     AND2_X1                        32
+     DFFRNQ_X1                      32
+     INV_X1                          1
+     MUX2_X1                        32
+     TIEH                            1
+
+=== reg_com ===
+
+   Number of wires:                  7
+   Number of wire bits:             13
+   Number of public wires:           7
+   Number of public wire bits:      13
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  5
+     NOR4_X1                         1
+     XOR2_X1                         4
+
+=== reg_WB ===
+
+   Number of wires:                 22
+   Number of wire bits:            275
+   Number of public wires:          22
+   Number of public wire bits:     275
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 10
+     BUF_X8                          1
+     CarryLookAhead_adder            1
+     INV_X1                          1
+     NOR2_X1                         1
+     TIEH                            1
+     TIEL                            1
+     mux16                           1
+     mux_2to_1_32                    3
+
+=== program_counter ===
+
+   Number of wires:                 45
+   Number of wire bits:            169
+   Number of public wires:          45
+   Number of public wire bits:     169
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                102
+     AND2_X1                        32
+     BUF_X4                          1
+     BUF_X8                          1
+     DFFRNQ_X1                      33
+     INV_X1                          1
+     MUX2_X1                        32
+     NAND2_X1                        1
+     TIEH                            1
+
+=== p_and ===
+
+   Number of wires:                  3
+   Number of wire bits:              3
+   Number of public wires:           3
+   Number of public wire bits:       3
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     AND2_X1                         1
+
+=== orr ===
+
+   Number of wires:                  3
+   Number of wire bits:              3
+   Number of public wires:           3
+   Number of public wire bits:       3
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     OR2_X1                          1
+
+=== or32 ===
+
+   Number of wires:                  3
+   Number of wire bits:             96
+   Number of public wires:           3
+   Number of public wire bits:      96
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 32
+     or1                            32
+
+=== or1 ===
+
+   Number of wires:                  3
+   Number of wire bits:              3
+   Number of public wires:           3
+   Number of public wire bits:       3
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     OR2_X1                          1
+
+=== operand_decode ===
+
+   Number of wires:                314
+   Number of wire bits:            815
+   Number of public wires:         314
+   Number of public wire bits:     815
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                413
+     AND4_X1                         2
+     AOI21_X1                        2
+     AOI22_X1                        1
+     BUF_X16                        13
+     BUF_X8                          2
+     CarryLookAhead_adder            1
+     DFFRNQ_X1                     120
+     INV_X1                        124
+     MUX2_X1                       111
+     NAND2_X1                       11
+     NAND3_X1                        2
+     NAND4_X1                        1
+     NOR2_X1                         4
+     NOR3_X1                         4
+     OAI21_X1                        7
+     OR3_X1                          1
+     TIEH                            1
+     TIEL                            1
+     mux_of                          2
+     mux_sh                          3
+
+=== mux_sh ===
+
+   Number of wires:                  4
+   Number of wire bits:             97
+   Number of public wires:           4
+   Number of public wire bits:      97
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 32
+     MUX2_X1                        32
+
+=== mux_of ===
+
+   Number of wires:                  4
+   Number of wire bits:             13
+   Number of public wires:           4
+   Number of public wire bits:      13
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  4
+     MUX2_X1                         4
+
+=== mux_mul ===
+
+   Number of wires:                  4
+   Number of wire bits:             97
+   Number of public wires:           4
+   Number of public wire bits:      97
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 32
+     MUX2_X1                        32
+
+=== mux_if ===
+
+   Number of wires:                  4
+   Number of wire bits:             97
+   Number of public wires:           4
+   Number of public wire bits:      97
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 32
+     MUX2_X1                        32
+
+=== mux_2to_1_8 ===
+
+   Number of wires:                  4
+   Number of wire bits:             25
+   Number of public wires:           4
+   Number of public wire bits:      25
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  8
+     MUX2_X1                         8
+
+=== mux_2to_1_32 ===
+
+   Number of wires:                  4
+   Number of wire bits:             97
+   Number of public wires:           4
+   Number of public wire bits:      97
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 32
+     MUX2_X1                        32
+
+=== mux_2to_1 ===
+
+   Number of wires:                  4
+   Number of wire bits:             97
+   Number of public wires:           4
+   Number of public wire bits:      97
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 32
+     MUX2_X1                        32
+
+=== mux_16to_1_64 ===
+
+   Number of wires:                 32
+   Number of wire bits:            996
+   Number of public wires:          32
+   Number of public wire bits:     996
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 15
+     mux_2to_1                      15
+
+=== mux16 ===
+
+   Number of wires:                  4
+   Number of wire bits:             13
+   Number of public wires:           4
+   Number of public wire bits:      13
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  4
+     MUX2_X1                         4
+
+=== mux128_8 ===
+
+   Number of wires:                140
+   Number of wire bits:           1103
+   Number of public wires:         140
+   Number of public wire bits:    1103
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 11
+     BUF_X4                          1
+     Mux_32_1by8                     4
+     buff_if4                        3
+     mux_2to_1_8                     3
+
+=== nand_dm ===
+
+   Number of wires:                  3
+   Number of wire bits:              3
+   Number of public wires:           3
+   Number of public wire bits:       3
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     NAND2_X1                        1
+
+=== and_md ===
+
+   Number of wires:                  3
+   Number of wire bits:              3
+   Number of public wires:           3
+   Number of public wire bits:       3
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     AND2_X1                         1
+
+=== multiplier_dat ===
+
+   Number of wires:                 29
+   Number of wire bits:            400
+   Number of public wires:          29
+   Number of public wire bits:     400
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 73
+     CarryLookAhead_adder            1
+     NAND2_X1                        1
+     XNOR2_X1                        1
+     XOR2_X1                         1
+     and_md                         30
+     buffer                          1
+     inverter_s                     33
+     mux_mul                         1
+     nand_dm                         1
+     register_mul                    1
+     register_op_MSB_mul             1
+     register_op_mul                 1
+
+=== multiplier_contr ===
+
+   Number of wires:                103
+   Number of wire bits:            117
+   Number of public wires:         103
+   Number of public wire bits:     117
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                105
+     AND3_X1                         1
+     AOI21_X1                        8
+     AOI22_X1                        4
+     BUF_X8                          3
+     DFFRNQ_X1                      18
+     INV_X1                         15
+     NAND2_X1                       16
+     NAND3_X1                        7
+     NAND4_X1                        7
+     NOR2_X1                         8
+     NOR3_X1                         2
+     NOR4_X1                         4
+     OAI21_X1                        7
+     OAI22_X1                        1
+     OR2_X1                          1
+     TIEH                            1
+     XNOR2_X1                        1
+     XOR2_X1                         1
+
+=== multipler ===
+
+   Number of wires:                 23
+   Number of wire bits:            153
+   Number of public wires:          23
+   Number of public wire bits:     153
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  4
+     TIEH                            1
+     TIEL                            1
+     multiplier_contr                1
+     multiplier_dat                  1
+
+=== memory_b32 ===
+
+   Number of wires:                 74
+   Number of wire bits:           2217
+   Number of public wires:          74
+   Number of public wire bits:    2217
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 99
+     AND2_X1                        32
+     BUF1_32                         3
+     BUF2_1by16                     30
+     BUF_X8                          1
+     Mux_32to_1                      1
+     memory_b                       32
+
+=== memory_b ===
+
+   Number of wires:                 38
+   Number of wire bits:            131
+   Number of public wires:          38
+   Number of public wire bits:     131
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 65
+     DFFRNQ_X1                      32
+     MUX2_X1                        32
+     TIEH                            1
+
+=== memory_access ===
+
+   Number of wires:                366
+   Number of wire bits:           3825
+   Number of public wires:         366
+   Number of public wire bits:    3825
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                464
+     AND2_X1                        33
+     BUF1_32                        70
+     BUF_X16                         1
+     BUF_X4                          1
+     BUF_X8                         11
+     DFFRNQ_X1                     103
+     INV_X1                        105
+     MUX2_X1                       103
+     Mux_32to_1                      1
+     NOR2_X1                         1
+     TIEH                            1
+     decoder32                       2
+     memory_b32                     32
+
+=== inverter_s ===
+
+   Number of wires:                  2
+   Number of wire bits:              2
+   Number of public wires:           2
+   Number of public wire bits:       2
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     INV_X1                          1
+
+=== inverter1 ===
+
+   Number of wires:                  2
+   Number of wire bits:              2
+   Number of public wires:           2
+   Number of public wire bits:       2
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     INV_X1                          1
+
+=== inv32 ===
+
+   Number of wires:                  2
+   Number of wire bits:             64
+   Number of public wires:           2
+   Number of public wire bits:      64
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 32
+     inverter1                      32
+
+=== instruction_memory ===
+
+   Number of wires:               1595
+   Number of wire bits:           8858
+   Number of public wires:        1595
+   Number of public wire bits:    8858
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               4664
+     \$_DLATCH_N_                 4096
+     AND2_X1                         1
+     BUF_X16                         2
+     INV_X1                          9
+     NAND2_X1                        4
+     NAND3_X1                      512
+     NOR2_X1                         3
+     NOR3_X1                        12
+     NOR4_X1                        18
+     buff_if6                        3
+     mux128_8                        4
+
+=== instruction_fetch ===
+
+   Number of wires:                 95
+   Number of wire bits:            633
+   Number of public wires:          95
+   Number of public wire bits:     633
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                266
+     BUF_X8                          2
+     CarryLookAhead_adder            1
+     DFFRNQ_X1                      64
+     INV_X1                         64
+     MUX2_X1                       128
+     TIEH                            1
+     TIEL                            1
+     buffer                          1
+     instruction_memory              1
+     mux_if                          2
+     program_counter                 1
+
+=== if_sub ===
+
+   Number of wires:                  5
+   Number of wire bits:              7
+   Number of public wires:           5
+   Number of public wire bits:       7
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  4
+     INV_X1                          1
+     NAND2_X1                        1
+     XNOR2_X1                        1
+     XOR2_X1                         1
+
+=== generate_propagate_add ===
+
+   Number of wires:                  7
+   Number of wire bits:              7
+   Number of public wires:           7
+   Number of public wire bits:       7
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     AND2_X1                         1
+     AOI21_X1                        1
+     INV_X1                          1
+
+=== ex_branch_units ===
+
+   Number of wires:                669
+   Number of wire bits:           1154
+   Number of public wires:         669
+   Number of public wire bits:    1154
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                853
+     AND2_X1                        36
+     AOI21_X1                       36
+     BUF_X4                          5
+     CarryLookAhead_adder            1
+     DFFRNQ_X1                     150
+     INV_X1                        193
+     MUX2_X1                       137
+     NAND2_X1                      137
+     NAND3_X1                        5
+     NAND4_X1                        2
+     NOR2_X1                        39
+     NOR4_X1                         1
+     OAI21_X1                       68
+     OAI22_X1                       32
+     OR2_X1                          1
+     TIEH                            1
+     TIEL                            1
+     XNOR2_X1                        1
+     alu                             1
+     reg_com                         2
+     st_out                          4
+
+=== divider_dat ===
+
+   Number of wires:                 30
+   Number of wire bits:            369
+   Number of public wires:          30
+   Number of public wire bits:     369
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 72
+     CarryLookAhead_adder            1
+     NAND2_X1                        1
+     XNOR2_X1                        1
+     XOR2_X1                         1
+     and_md                         30
+     inverter_s                     33
+     mux                             1
+     nand_dm                         1
+     register                        1
+     register_op                     1
+     register_op_MSB                 1
+
+=== divider_contr ===
+
+   Number of wires:                 91
+   Number of wire bits:             99
+   Number of public wires:          91
+   Number of public wire bits:      99
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 93
+     AND2_X1                         4
+     AND3_X1                         2
+     AOI21_X1                        5
+     AOI22_X1                        3
+     BUF_X4                          1
+     BUF_X8                          3
+     DFFRNQ_X1                      17
+     INV_X1                         11
+     MUX2_X1                         2
+     NAND2_X1                       14
+     NAND3_X1                        4
+     NOR2_X1                        13
+     NOR3_X1                         1
+     NOR4_X1                         1
+     OAI21_X1                        5
+     OAI22_X1                        3
+     OR3_X1                          1
+     TIEH                            1
+     TIEL                            1
+     XNOR2_X1                        1
+
+=== divider ===
+
+   Number of wires:                 18
+   Number of wire bits:            142
+   Number of public wires:          18
+   Number of public wire bits:     142
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     divider_contr                   1
+     divider_dat                     1
+
+=== decoder32 ===
+
+   Number of wires:                 23
+   Number of wire bits:             58
+   Number of public wires:          23
+   Number of public wire bits:      58
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 53
+     INV_X1                          5
+     NAND2_X1                        5
+     NAND3_X1                        5
+     NAND4_X1                        4
+     NOR2_X1                        15
+     NOR3_X1                         8
+     NOR4_X1                        10
+     OR2_X1                          1
+
+=== comarator_eq ===
+
+   Number of wires:                  8
+   Number of wire bits:             65
+   Number of public wires:           8
+   Number of public wire bits:      65
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 32
+     INV_X1                          1
+     orr                            31
+
+=== buffer_8 ===
+
+   Number of wires:                  2
+   Number of wire bits:             64
+   Number of public wires:           2
+   Number of public wire bits:      64
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 32
+     BUF_X8                         32
+
+=== buffer10_8 ===
+
+   Number of wires:                 19
+   Number of wire bits:            608
+   Number of public wires:          19
+   Number of public wire bits:     608
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 18
+     buffer_8                       18
+
+=== buffer10 ===
+
+   Number of wires:                 19
+   Number of wire bits:            608
+   Number of public wires:          19
+   Number of public wire bits:     608
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 18
+     buffer                         18
+
+=== buffer ===
+
+   Number of wires:                  2
+   Number of wire bits:             64
+   Number of public wires:           2
+   Number of public wire bits:      64
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 32
+     BUF_X4                         32
+
+=== buff_if6 ===
+
+   Number of wires:                  2
+   Number of wire bits:             14
+   Number of public wires:           2
+   Number of public wire bits:      14
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  7
+     BUF_X4                          7
+
+=== buff_if4 ===
+
+   Number of wires:                  2
+   Number of wire bits:             10
+   Number of public wires:           2
+   Number of public wire bits:      10
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  5
+     BUF_X4                          5
+
+=== buff_if2 ===
+
+   Number of wires:                  2
+   Number of wire bits:              6
+   Number of public wires:           2
+   Number of public wire bits:       6
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     BUF_X4                          3
+
+=== buff_barrelx ===
+
+   Number of wires:                 31
+   Number of wire bits:            992
+   Number of public wires:          31
+   Number of public wire bits:     992
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 30
+     buffer                         30
+
+=== branch_predictor ===
+
+   Number of wires:                 64
+   Number of wire bits:            127
+   Number of public wires:          64
+   Number of public wire bits:     127
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 87
+     AND2_X1                         1
+     AOI21_X1                       12
+     DFFRNQ_X1                      22
+     INV_X1                          5
+     MUX2_X1                         9
+     NAND2_X1                       13
+     NAND3_X1                        2
+     NOR2_X1                         9
+     NOR3_X1                         2
+     OAI21_X1                        7
+     OAI22_X1                        1
+     OR2_X1                          2
+     TIEH                            1
+     if_sub                          1
+
+=== branch_prediction ===
+
+   Number of wires:                 53
+   Number of wire bits:            202
+   Number of public wires:          53
+   Number of public wire bits:     202
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 88
+     AOI22_X1                        6
+     DFFRNQ_X1                       2
+     INV_X1                          1
+     NAND2_X1                        3
+     NOR2_X1                         1
+     OR4_X1                          1
+     Pc_hitmiss                      4
+     TIEH                            1
+     TIEL                            1
+     and_pr                         36
+     branch_predictor                4
+     or_pr                          27
+     st_out                          1
+
+=== or_pr ===
+
+   Number of wires:                  3
+   Number of wire bits:              3
+   Number of public wires:           3
+   Number of public wire bits:       3
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     OR2_X1                          1
+
+=== and_pr ===
+
+   Number of wires:                  3
+   Number of wire bits:              3
+   Number of public wires:           3
+   Number of public wire bits:       3
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     AND2_X1                         1
+
+=== barrel_shifter ===
+
+   Number of wires:                 90
+   Number of wire bits:           2733
+   Number of public wires:          90
+   Number of public wire bits:    2733
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 10
+     BUF_X4                          5
+     Mux_32to_1                      2
+     TIEL                            1
+     buff_barrelx                    1
+     mux_2to_1_32                    1
+
+=== arithmetic_shft ===
+
+   Number of wires:                 35
+   Number of wire bits:           1093
+   Number of public wires:          35
+   Number of public wire bits:    1093
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     Mux_32to_1                      1
+
+=== and_orr ===
+
+   Number of wires:                  5
+   Number of wire bits:              5
+   Number of public wires:           5
+   Number of public wire bits:       5
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     AOI21_X1                        1
+     INV_X1                          1
+
+=== alu ===
+
+   Number of wires:                 61
+   Number of wire bits:           1124
+   Number of public wires:          61
+   Number of public wire bits:    1124
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 28
+     AND2_X1                         1
+     AND3_X1                         1
+     AOI21_X1                        1
+     And32                           1
+     CarryLookAhead_adder            1
+     INV_X1                          3
+     NAND2_X1                        1
+     NOR2_X1                         1
+     NOR3_X1                         1
+     NOR4_X1                         1
+     OAI22_X1                        1
+     OR2_X1                          1
+     TIEH                            1
+     TIEL                            1
+     arithmetic_shft                 1
+     barrel_shifter                  1
+     buffer10                        1
+     buffer10_8                      1
+     comarator_eq                    1
+     divider                         1
+     inv32                           1
+     multipler                       1
+     mux_16to_1_64                   1
+     or32                            1
+     subtractor                      1
+     xor32                           1
+
+=== adder ===
+
+   Number of wires:                  8
+   Number of wire bits:              8
+   Number of public wires:           8
+   Number of public wire bits:       8
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  5
+     NAND2_X1                        2
+     OAI21_X1                        1
+     XNOR2_X1                        2
+
+=== Pc_hitmiss ===
+
+   Number of wires:                  6
+   Number of wire bits:             22
+   Number of public wires:           6
+   Number of public wire bits:      22
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  4
+     AND3_X1                         1
+     XNOR2_X1                        1
+     reg_com                         2
+
+=== Mux_8_to1 ===
+
+   Number of wires:                 20
+   Number of wire bits:            487
+   Number of public wires:          20
+   Number of public wire bits:     487
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 10
+     BUF_X4                          3
+     mux_2to_1_32                    7
+
+=== Mux_8_1by8 ===
+
+   Number of wires:                 20
+   Number of wire bits:            127
+   Number of public wires:          20
+   Number of public wire bits:     127
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 11
+     BUF_X4                          4
+     mux_2to_1_8                     7
+
+=== Mux_32to_1 ===
+
+   Number of wires:                 43
+   Number of wire bits:           1260
+   Number of public wires:          43
+   Number of public wire bits:    1260
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 14
+     BUF_X4                          7
+     Mux_8_to1                       4
+     mux_2to_1_32                    3
+
+=== Mux_32_1by8 ===
+
+   Number of wires:                 44
+   Number of wire bits:            327
+   Number of public wires:          44
+   Number of public wire bits:     327
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 11
+     BUF_X4                          1
+     Mux_8_1by8                      4
+     buff_if2                        3
+     mux_2to_1_8                     3
+
+=== mux ===
+
+   Number of wires:                  4
+   Number of wire bits:             97
+   Number of public wires:           4
+   Number of public wire bits:      97
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 32
+     MUX2_X1                        32
+
+=== CarryLookAhead_adder ===
+
+   Number of wires:                 20
+   Number of wire bits:            267
+   Number of public wires:          20
+   Number of public wire bits:     267
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                106
+     And_Or_stage1                  31
+     adder                          33
+     and_orr                        11
+     generate_propagate_add         31
+
+=== BUF2_1by16 ===
+
+   Number of wires:                  7
+   Number of wire bits:             38
+   Number of public wires:           7
+   Number of public wire bits:      38
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 21
+     BUF_X2                          4
+     BUF_X4                         17
+
+=== BUF1_32 ===
+
+   Number of wires:                 16
+   Number of wire bits:             47
+   Number of public wires:          16
+   Number of public wire bits:      47
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 30
+     BUF_X4                         30
+
+=== And_Or_stage1 ===
+
+   Number of wires:                  4
+   Number of wire bits:              4
+   Number of public wires:           4
+   Number of public wire bits:       4
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     AND2_X1                         1
+     XOR2_X1                         1
+
+=== And32 ===
+
+   Number of wires:                  3
+   Number of wire bits:             96
+   Number of public wires:           3
+   Number of public wire bits:      96
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 32
+     p_and                          32
+
+=== \$_DLATCH_N_ ===
+
+   Number of wires:                  4
+   Number of wire bits:              4
+   Number of public wires:           4
+   Number of public wire bits:       4
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     INV_X1                          1
+     LHQ_X1                          1
+
+=== design hierarchy ===
+
+   risc_processor                    1
+     branch_prediction               1
+       Pc_hitmiss                    4
+         reg_com                     2
+       and_pr                       36
+       branch_predictor              4
+         if_sub                      1
+       or_pr                        27
+       st_out                        1
+     ex_branch_units                 1
+       CarryLookAhead_adder          1
+         And_Or_stage1              31
+         adder                      33
+         and_orr                    11
+         generate_propagate_add     31
+       alu                           1
+         And32                       1
+           p_and                    32
+         CarryLookAhead_adder        1
+           And_Or_stage1            31
+           adder                    33
+           and_orr                  11
+           generate_propagate_add     31
+         arithmetic_shft             1
+           Mux_32to_1                1
+             Mux_8_to1               4
+               mux_2to_1_32          7
+             mux_2to_1_32            3
+         barrel_shifter              1
+           Mux_32to_1                2
+             Mux_8_to1               4
+               mux_2to_1_32          7
+             mux_2to_1_32            3
+           buff_barrelx              1
+             buffer                 30
+           mux_2to_1_32              1
+         buffer10                    1
+           buffer                   18
+         buffer10_8                  1
+           buffer_8                 18
+         comarator_eq                1
+           orr                      31
+         divider                     1
+           divider_contr             1
+           divider_dat               1
+             CarryLookAhead_adder      1
+               And_Or_stage1        31
+               adder                33
+               and_orr              11
+               generate_propagate_add     31
+             and_md                 30
+             inverter_s             33
+             mux                     1
+             nand_dm                 1
+             register                1
+             register_op             1
+             register_op_MSB         1
+         inv32                       1
+           inverter1                32
+         multipler                   1
+           multiplier_contr          1
+           multiplier_dat            1
+             CarryLookAhead_adder      1
+               And_Or_stage1        31
+               adder                33
+               and_orr              11
+               generate_propagate_add     31
+             and_md                 30
+             buffer                  1
+             inverter_s             33
+             mux_mul                 1
+             nand_dm                 1
+             register_mul            1
+             register_op_MSB_mul      1
+             register_op_mul         1
+         mux_16to_1_64               1
+           mux_2to_1                15
+         or32                        1
+           or1                      32
+         subtractor                  1
+           CarryLookAhead_adder      1
+             And_Or_stage1          31
+             adder                  33
+             and_orr                11
+             generate_propagate_add     31
+           inverter_s               64
+           zero_check                1
+         xor32                       1
+           xor1                     32
+       reg_com                       2
+       st_out                        4
+     instruction_fetch               1
+       CarryLookAhead_adder          1
+         And_Or_stage1              31
+         adder                      33
+         and_orr                    11
+         generate_propagate_add     31
+       buffer                        1
+       instruction_memory            1
+         \$_DLATCH_N_             4096
+         buff_if6                    3
+         mux128_8                    4
+           Mux_32_1by8               4
+             Mux_8_1by8              4
+               mux_2to_1_8           7
+             buff_if2                3
+             mux_2to_1_8             3
+           buff_if4                  3
+           mux_2to_1_8               3
+       mux_if                        2
+       program_counter               1
+     memory_access                   1
+       BUF1_32                      70
+       Mux_32to_1                    1
+         Mux_8_to1                   4
+           mux_2to_1_32              7
+         mux_2to_1_32                3
+       decoder32                     2
+       memory_b32                   32
+         BUF1_32                     3
+         BUF2_1by16                 30
+         Mux_32to_1                  1
+           Mux_8_to1                 4
+             mux_2to_1_32            7
+           mux_2to_1_32              3
+         memory_b                   32
+     operand_decode                  1
+       CarryLookAhead_adder          1
+         And_Or_stage1              31
+         adder                      33
+         and_orr                    11
+         generate_propagate_add     31
+       mux_of                        2
+       mux_sh                        3
+     reg_WB                          1
+       CarryLookAhead_adder          1
+         And_Or_stage1              31
+         adder                      33
+         and_orr                    11
+         generate_propagate_add     31
+       mux16                         1
+       mux_2to_1_32                  3
+     reg_com                         2
+     register_pro                    1
+
+   Number of wires:              94469
+   Number of wire bits:         567400
+   Number of public wires:       94469
+   Number of public wire bits:  567400
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:             155014
+     AND2_X1                      1830
+     AND3_X1                        10
+     AND4_X1                         2
+     AOI21_X1                      596
+     AOI22_X1                      143
+     BUF_X16                        16
+     BUF_X2                       3840
+     BUF_X4                      24128
+     BUF_X8                        653
+     DFFRNQ_X1                   34134
+     INV_X1                       5229
+     LHQ_X1                       4096
+     MUX2_X1                     75091
+     NAND2_X1                     1308
+     NAND3_X1                      686
+     NAND4_X1                       30
+     NOR2_X1                       175
+     NOR3_X1                        44
+     NOR4_X1                        59
+     OAI21_X1                      863
+     OAI22_X1                       41
+     OR2_X1                        103
+     OR3_X1                          2
+     OR4_X1                          1
+     TIEH                         1048
+     TIEL                           10
+     XNOR2_X1                      541
+     XOR2_X1                       335
+
