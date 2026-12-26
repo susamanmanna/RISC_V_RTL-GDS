@@ -1,0 +1,27 @@
+read_verilog risc_synthesis_optim.v
+read_liberty -lib NanGate_15nm_OCL_typical_conditional_ecsm.lib
+hierarchy
+tee -o hierarchy_check.txt hierarchy -check -top risc_processor
+tee -o check.txt check
+tee -o risc_design_info.txt stat
+tee -o risc_design_statistics.txt stat -width
+
+tee -o risc_design_area_report.txt stat -liberty NanGate_15nm_OCL_typical_conditional_ecsm.lib
+tee -o list_module.txt ls
+write_json risc_design_view.json
+show -format svg -prefix risc_design_schematic_diagram risc_processor
+
+read_verilog pipeline_processor.v
+proc
+clean
+show risc_processor
+opt
+share -aggressive
+memory_map
+opt
+techmap
+dfflibmap -liberty NanGate_15nm_OCL_typical_conditional_ecsm.lib
+abc -liberty NanGate_15nm_OCL_typical_conditional_ecsm.lib
+hilomap -singleton -hicell TIEH Z -locell TIEL  ZN
+clean
+write_verilog -noattr -noexpr -nohex -nodec risc_synthesi.v
