@@ -199,9 +199,7 @@ assign L_shift29 = {bf_O15[2:0],29'b0};
 assign L_shift30 = {bf_O15[1:0],30'b0};
 assign L_shift31 = {bf_O15[0],31'b0};
 
-wire [4:0]sm ;
-  (right_shift2),.in3(right_shift3),.in4(right_shift4),.in5(right_shift5),.in6(right_shift6),.in7(right_shift_7),.sel(shift), .y(right_side));
-
+ wire [4:0]sm ;
 buf Bam (sm[0],shift[0]);
 buf Ba1_ (sm[1],shift[1]);
 buf Ba2m (sm[2],shift[2]);
