@@ -78,7 +78,7 @@ assign right_shift4[3]= data_in[7];
 assign right_shift4[4]= data_in[8];
 assign right_shift4[5]= data_in[9];
 assign right_shift4[6]= data_in[10];
-assign right_shift4[7]= data_in[12];
+    assign right_shift4[7]= data_in[11];
 assign right_shift4[31:8]={({4{data_in[31]}}),data_in[31:12]};
 //** right 5
 assign right_shift5[0]= data_in[5];
