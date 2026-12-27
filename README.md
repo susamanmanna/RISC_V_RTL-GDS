@@ -1,9 +1,9 @@
 # RISC_V_RTL-GDS
 Design a optimize pipelined RISC-V processor.
 The stages it have : Instruction Fetch(IF),Operand Decode(OD), Execution Stage(EX), Memory Access(MA), Register Write-Back(RW).
-The design clock period - ps, and frequency - GHZ.
-The Design area 308683 um².
-The power - .
+⚪The design clock period - 420 ps, and frequency - 2.38 GHZ.
+⚪The Design area 308683 um².
+⚪The power - 0.509 Watts.
 Here at the each folder contains :
 1️⃣ Architecture Diagram -Top to down risc v module design specifications and the instances.
 2️⃣ Front End - The RTL design at verilog and the test benches.Here, the result for factorial, summation and prime checking .
