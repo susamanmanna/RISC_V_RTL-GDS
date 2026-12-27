@@ -217,7 +217,7 @@ branch_predictor bpre3 (.bt_EX(btkEX),.clk(clk),.clr(clr),.bTake(bt3),.br_insID(
 Pc_hitmiss pch3  (.pc_in(pc_in),.pc_st(pcst3),.have(h3));
 
 
-branch_predictor bpre4 (.bt_EX(btkEX),.clk(clk),.clr(clr),.bTake(bt4),.br_insID(br_ins),.br_insEX(br_insEX),.pcst(pcst4),.pc_i(pc_in),.ht(h4),.bran_PC(branchPC) ,.pred_n(out),.pred_index(yu4) ,.pcupdt(pc_miss),.jumping_str(js4),.initi(2'b11),.pc_inEx(pc_inEx));
+ branch_predictor bpre4 (.bt_EX(btkEX),.clk(clk),.clr(clr),.bTake(bt4),.br_insID(br_ins),.br_insEX(br_insEx),.pcst(pcst4),.pc_i(pc_in),.ht(h4),.bran_PC(branchPC) ,.pred_n(out),.pred_index(yu4) ,.pcupdt(pc_miss),.jumping_str(js4),.initi(2'b11),.pc_inEx(pc_inEx));
 Pc_hitmiss pch4  (.pc_in(pc_in),.pc_st(pcst4),.have(h4));
 endmodule
 
