@@ -35,3 +35,10 @@ report_checks -path_delay max > risc_post_placement_setup_check.txt
  write_db post_place.odb
  pin_access -verbose 2
 
+
+
+
+
+
+
+
